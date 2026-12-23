@@ -1,0 +1,12 @@
+repo,strateji,ana_dal,eski_dal,ekip,gerekce
+element-hq/element-x-android,GitFlow,develop,,orta,develop + main + release/* + hotfix/*
+RocketChat/Rocket.Chat,GitFlow,develop,,büyük,develop + master + release-*; sürümler master dalına birleştirilir
+nf-core/tools,GitFlow,dev,,orta,dev dalında geliştirme; sürümler main dalına birleştirilir
+LLNL/axom,GitFlow,develop,,küçük,develop dalında geliştirme; sürümler main dalına birleştirilir
+cli/cli,GitHub Flow,trunk,,büyük,tek uzun ömürlü dal; sürümler etiketle çıkar
+Homebrew/brew,GitHub Flow,main,master,büyük,tek uzun ömürlü dal; sürümler etiketle çıkar
+sympy/sympy,GitHub Flow,master,,büyük,tek geliştirme dalı; sürüm dalı yalnızca yayın sırasında açılır
+sharkdp/bat,GitHub Flow,master,,orta,tek uzun ömürlü dal; sürümler etiketle çıkar
+microsoft/vscode,TBD benzeri,main,,büyük,main dalına doğrudan commit ve kısa PR; sürüm için release/* kesilir
+woocommerce/woocommerce-ios,TBD benzeri,trunk,,orta,trunk + sürüm için kesilen kısa ömürlü release/*
+Automattic/pocket-casts-ios,TBD benzeri,trunk,,orta,trunk + sürüm için kesilen kısa ömürlü release/*

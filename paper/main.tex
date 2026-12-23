@@ -1,0 +1,305 @@
+\documentclass[conference,a4paper]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,turkish,shorthands=off]{babel}
+\usepackage{tgtermes}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{tikz}
+\usepackage{microtype}
+\usepackage{flushend}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\urlstyle{same}
+\graphicspath{{../figures/}}
+\hyphenation{Git-Hub Git-Flow woo-commerce-ios pocket-casts-ios ele-ment-x-an-droid}
+
+\input{macros}
+\newcommand{\ing}[1]{\textit{#1}}
+\newcommand{\depoAdresi}{https://github.com/metinyurdev/aie501-scm}
+\renewcommand{\IEEEkeywordsname}{Anahtar Kelimeler}
+\addto\captionsturkish{\renewcommand{\refname}{KAYNAKLAR}}
+
+\begin{document}
+\bstctlcite{ayar}
+
+\title{Dallanma Stratejileri ve Entegrasyon Riski: 11 Açık Kaynak GitHub Deposunda Dal Ömrü, Birleştirme Çatışması ve Değişiklik Teslim Süresi\par\vspace{6pt}
+{\large\linespread{1}\selectfont (Branching Strategies and Integration Risk: Branch Lifetime, Merge Conflicts and Lead Time for Changes in 11 Open Source GitHub Repositories)\par}\vspace{-4pt}}
+
+\author{\IEEEauthorblockN{Metin Yurduseven}
+\IEEEauthorblockA{Bilgisayar Mühendisliği Bölümü, Ankara Bilim Üniversitesi\\
+AIE 501 Yazılım Proje Yönetimi --- 265013007\\
+metin.yurduseven@ankarabilim.edu.tr}}
+
+\maketitle
+
+\begin{abstract}
+Yazılım ekipleri dallanma stratejisini çoğu zaman alışkanlığa göre seçmekte, bu seçimin entegrasyon riskiyle ilişkisi ise nadiren ölçülmektedir. Bu çalışmada GitFlow, GitHub Flow ve gövde tabanlı geliştirme (TBD) benzeri akışları kullanan \nDepo{} açık kaynak GitHub deposunda 2023--2025 arasında birleştirilen \nPR{} çekme isteği (PR) incelenmiştir. PR dallarındaki senkron birleştirmeler \texttt{git merge-tree} ile yeniden oynatılmış ve PR'ların \%\oranCatisma{}'sinde çatışma görülmüştür. Rastgele etkili lojistik regresyonda dal ömrü çatışma ile ilişkili bulunmuş (odds oranı \orOmur; \%95 GA \orOmurAlt--\orOmurUst), ilişkinin yönü \nDepo{} deponun tamamında aynı çıkmıştır. Sınanan 2 günlük eşik ise desteklenmemiştir: dal ömrü ilk senkrona kadar ölçüldüğünde eğimde kırılma kalmamaktadır ($p=\kirP$). Stratejiler arasındaki fark \nDepo{} depoyla rastlantıdan ayrılamamıştır ($p=\permDuz$). Little Yasası ve Poisson varsayımına dayanan kapalı formlu modelin doğrusal biçimi veriye uymamış, çatışma yoğunluğunun dal ömrünün \usT{} üssüyle arttığı biçim gözlenen oranları yakından izlemiştir. Bu modele göre tipik bir depoda 2 günlük dalın çatışma olasılığı 10 satırlık PR'da \%\ikiGunOn, 1\,000 satırlık PR'da \%\ikiGunBin'tür. Değişiklik teslim süresinin büyük bölümü birleştirmeden sonra sürüm beklenirken geçmektedir. Sonuçlar, gün cinsinden tek bir sınır yerine dal ömrü ile PR boyutunun birlikte yönetilmesi gerektiğine işaret etmektedir.
+\end{abstract}
+
+\begin{IEEEkeywords}
+dallanma stratejisi, birleştirme çatışması, dal ömrü, değişiklik teslim süresi, yazılım konfigürasyon yönetimi, GitHub madenciliği
+\end{IEEEkeywords}
+
+\begin{otherlanguage}{english}
+\renewcommand{\abstractname}{Abstract}
+\begin{abstract}
+Software teams often choose a branching strategy by habit, and its relation to integration risk is rarely measured. This study examines \nPR{} pull requests merged between 2023 and 2025 in \nDepo{} open source GitHub repositories that follow GitFlow, GitHub Flow or trunk-based-like workflows. Synchronization merges inside pull request branches were replayed with \texttt{git merge-tree}, and \oranCatismaEn\% of the pull requests had a conflict. In a random-effects logistic regression, branch lifetime was associated with conflicts (odds ratio \orOmurEn, 95\% CI \orOmurAltEn--\orOmurUstEn), with the same direction in all repositories. The hypothesized two-day threshold was not supported: no change in slope remained when lifetime was measured up to the first synchronization ($p=\kirPEn$). Differences between strategies could not be separated from chance ($p=\permDuzEn$). A linear Poisson model did not fit, whereas a power form with a lifetime exponent of \usTEn{} followed the observed rates closely. Most of the lead time for changes was spent waiting for a release. The results suggest managing branch lifetime and pull request size together instead of a fixed limit in days.
+\end{abstract}
+\renewcommand{\IEEEkeywordsname}{Index Terms}
+\begin{IEEEkeywords}
+branching strategy, merge conflict, branch lifetime, lead time for changes, software configuration management, mining software repositories
+\end{IEEEkeywords}
+\end{otherlanguage}
+
+\section{GİRİŞ (\ing{Introduction})}
+Yazılım konfigürasyon yönetiminde dallar, geliştiricilerin birbirini beklemeden çalışmasını sağlar. Ancak dal ana daldan ayrı kaldıkça iki tarafta da değişiklik birikir ve bunların birleştirilmesi zorlaşır. Dallanma stratejisi, bu ayrılığın ne kadar süreceğini ve nasıl sonlanacağını belirleyen kurallar bütünüdür. GitFlow, geliştirmeyi uzun ömürlü bir \texttt{develop} dalında toplayıp sürümleri ayrı dallarda hazırlar. GitHub Flow tek bir ana dal ve kısa ömürlü konu dallarıyla çalışır. Gövde tabanlı geliştirmede (TBD) ise değişiklikler çok sık aralıklarla ana dala alınır, sürüm dalı yalnızca yayın sırasında kesilir.
+
+Uygulamada kısa ömürlü dal önerisi zaman zaman 2 gün gibi sabit bir sınırla ifade edilmektedir. Bu sınırın veride bir karşılığı olup olmadığı ve stratejinin dal ömründen bağımsız bir fark yaratıp yaratmadığı proje yöneticisi için önemlidir. Strateji değiştirmek bütün ekibi etkiler, dal ömrünü veya PR boyutunu sınırlamak ise daha küçük bir müdahaledir.
+
+Bu çalışmada \nDepo{} açık kaynak deponun gerçek git geçmişi üzerinde üç hipotez sınanmıştır:
+\begin{itemize}
+  \item \textbf{H1:} Dal ömrü uzadıkça çatışma olasılığı artar.
+  \item \textbf{H2:} Bu artışın eğimi 2 gün civarında değişir.
+  \item \textbf{H3:} Dal ömrü ve PR boyutu hesaba katıldığında stratejiler arasındaki çatışma farkı küçülür.
+\end{itemize}
+Çalışmanın katkısı üç noktadadır: (i) çatışmayı PR dalının içinde ölçen ve squash ile birleştirilen PR'ları da kapsayan bir yöntem, (ii) kapalı formlu bir çatışma modelinin gerçek veriyle sınanması ve (iii) sonuçların CMMI, PMBOK ve SPICE ile ilişkilendirilmesi. Hipotezler ve analiz planı küçük bir pilotun ardından, asıl veri toplanmadan önce yazılmış; sonraki değişiklikler kayıt altına alınmıştır.\footnote{Kod ve veri deposu: \expandafter\url\expandafter{\depoAdresi}}
+
+\section{İLGİLİ ÇALIŞMALAR (\ing{Related Work})}
+Shihab ve arkadaşları~\cite{shihab2012}, Windows Vista ve Windows 7 üzerinde dal yapısı ile organizasyon yapısının uyuşmadığı durumlarda sürüm sonrası hataların daha fazla olduğunu bildirmiştir. Bird ve Zimmermann~\cite{bird2012} değişikliklerin ekipler arasında geç ulaşmasını öne çıkan sorunlardan biri olarak saptamış ve bir dalın kaldırılmasının etkisini hesaplayan bir analiz önermiştir.
+
+Çatışmalar üzerine yapılan çalışmalar daha geniştir. Brun ve arkadaşları~\cite{brun2013} dokuz açık kaynak sistemde çatışmaların sık ve kalıcı olduğunu göstermiş, geliştiriciyi erken uyaran bir araç geliştirmiştir. Ghiotto ve arkadaşları~\cite{ghiotto2020} 2\,731 Java projesinde çatışmaların boyutunu ve çözüm biçimlerini sınıflandırmış, Shen ve arkadaşları~\cite{shen2023} 208 projede metinsel çatışmaların yanında derleme ve test çatışmalarını da incelemiştir. Vale ve arkadaşları~\cite{vale2021} çözüm süresini uzatan etkenleri araştırmış, Aldndni ve arkadaşları~\cite{aldndni2023} geliştiricinin çatışmayı hangi yolla çözeceğini tahmin eden bir model kurmuştur.
+
+Çatışmanın tahmin edilebilirliği konusunda sonuçlar uyuşmamaktadır. Leßenich ve arkadaşları~\cite{lessenich2018} 163 projede geliştiricilerin önerdiği yedi göstergeden hiçbirinin çatışma sayısını tahmin etmediğini bildirmiştir. Owhadi-Kareshk ve arkadaşları~\cite{owhadi2019} 744 depoda çatışmasız birleştirmeleri yüksek başarıyla, çatışmalı olanları ise daha düşük başarıyla (F1 0,57--0,68) ayırt edebilmiştir. Dias ve arkadaşları~\cite{dias2020} daha uzun sürede geliştirilen ve daha büyük katkıların çatışmayla daha sık birlikte görüldüğünü bulmuştur; bu sonuç H1'in doğrudan dayanağıdır.
+
+Teslim süresi tarafında Zhang ve arkadaşları~\cite{zhang2022} PR'ların kapanma süresini karma etkili regresyonla açıklamış, Bernardo ve arkadaşları~\cite{bernardo2023} sürekli entegrasyona geçişin birleştirilmiş PR'ların teslimini her zaman hızlandırmadığını göstermiştir. İncelenen çalışmalarda strateji, dal ömrü ve teslim süresi aynı veri üzerinde birlikte ele alınmamış, sabit bir gün eşiği de sınanmamıştır.
+
+\section{YÖNTEM (\ing{Methodology})}
+\subsection{Depo Seçimi ve Strateji Etiketi}
+Depolar üç ölçüte göre seçilmiştir: 2023--2025 arasında en az 200 birleştirilmiş PR, PR'ların en az \%1'inde senkron birleştirme ve ana dal ile etiketleri içeren klonun en fazla 2~GB olması. Strateji etiketi yalnızca dal yapısına ve sürüm çıkarma biçimine göre verilmiştir. PR ömrü etiketi belirlemez; aksi halde H2 kendi tanımını sınamış olurdu. Üçüncü gruptaki depolar PR ve sürüm dalı da kullandığı için ``TBD benzeri'' olarak adlandırılmıştır. Rebase ile çalışan kubernetes, cargo ve cockroach gibi depolar senkron birleştirme bırakmadığı için listeye alınamamıştır.
+
+\subsection{Veri Toplama ve Çatışma Ölçümü}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize, node distance=3.6mm,
+  box/.style={draw=black!65, rounded corners=1.5pt, align=center, inner sep=3pt, text width=#1, fill=black!3},
+  box/.default=74mm,
+  arr/.style={-{Stealth[length=1.8mm]}, black!65}]
+\node[box] (api) {GitHub API: ana dala birleştirilen \nHam{} PR (\nDepo{} depo)};
+\node[box, below=of api] (filtre) {Bot hesapları (\nBot) ve sürüm dalı PR'ları (\nSurumDali) çıkarılır,\\ kullanıcı adları tuzlu SHA-256 ile özetlenir};
+\node[box, below=of filtre] (orneklem) {Depo başına en fazla 3\,000 PR, rastgele: \nOrneklem{} PR};
+\node[box=34mm, below left=4mm and -35.5mm of orneklem] (merge) {Birleştirme commit'i:\\ ikinci ebeveyn};
+\node[box=34mm, below right=4mm and -35.5mm of orneklem] (squash) {Squash/rebase:\\ \texttt{refs/pull/N/head}};
+\coordinate (orta) at ($(merge.south)!0.5!(squash.south)$);
+\node[box, below=4mm of orta] (senkron) {PR dalında ana dalı içeri alan birleştirmeler bulunur\\ (\nSenkron{} PR'da en az bir senkron)};
+\node[box, below=of senkron] (tree) {\texttt{git merge-tree -{}-write-tree -{}-name-only}\\ ile yeniden oynatma: \nCatisma{} PR'da çatışma};
+\node[box=34mm, below left=4mm and -35.5mm of tree] (model) {Regresyon, LOOCV,\\ kapalı formlu model};
+\node[box=34mm, below right=4mm and -35.5mm of tree] (surum) {\nSurum{} kararlı sürüm:\\ teslim süresi, CFR};
+\draw[arr] (api) -- (filtre);
+\draw[arr] (filtre) -- (orneklem);
+\draw[arr] (orneklem.south -| merge) -- (merge);
+\draw[arr] (orneklem.south -| squash) -- (squash);
+\draw[arr] (merge) -- (merge |- senkron.north);
+\draw[arr] (squash) -- (squash |- senkron.north);
+\draw[arr] (senkron) -- (tree);
+\draw[arr] (tree.south -| model) -- (model);
+\draw[arr] (tree.south -| surum) -- (surum);
+\end{tikzpicture}
+\caption{Ölçüm akışı. \ing{Measurement flow.}}
+\label{fig:akis}
+\end{figure}
+
+Ölçüm adımları Şekil~\ref{fig:akis} üzerindedir, analiz birimi PR'dır. GitHub çatışan bir PR'ın birleştirilmesine izin vermediği için ana daldaki birleştirme commit'lerinde çatışma neredeyse hiç görülmez. Çatışma, geliştiricinin ana daldaki yenilikleri kendi dalına aldığı senkron birleştirmelerde ortaya çıkar. Bu nedenle her PR'ın dal geçmişi çıkarılmış, ana dalı içeri alan her birleştirme iki ebeveyniyle \texttt{git merge-tree} kullanılarak yeniden oynatılmıştır. Bu birleştirmelerden en az biri çatışıyorsa PR çatışmalı sayılmıştır. \texttt{merge=union} gibi kurallar, PR dalının o andaki \texttt{.gitattributes} dosyasından okunmuştur.
+
+PR'ların \%\oranSquash'ü squash veya rebase ile birleştirilmiştir ve ana dalda dal geçmişi bırakmaz. Bunların geçmişi GitHub'ın sakladığı \texttt{refs/pull} uçlarından alınmıştır. Örneklemdeki \nOrneklem{} PR'dan yalnızca \nElenen'inin commit'lerine ulaşılamamıştır. Dal ömrü $T$, ilk commit'ten birleştirmeye kadar geçen gündür. Çatışma çözmek de dalın ömrünü uzattığından, ikinci bir ölçü olarak ilk commit'ten ilk senkrona kadar geçen süre de hesaplanmıştır.
+
+\subsection{Değişiklik Teslim Süresi ve CFR}
+Değişiklik teslim süresi, PR'ın ilk commit'inden bu değişikliği içeren ilk kararlı sürüm etiketine kadar geçen süredir. Henüz sürüme girmemiş PR'lar sansürlü kabul edilmiş ve medyanlar Kaplan-Meier yöntemiyle hesaplanmıştır. Değişiklik başarısızlık oranı,
+\begin{equation}
+\mathrm{CFR} = \frac{\text{başarısız sürüm sayısı}}{\text{toplam sürüm sayısı}}
+\end{equation}
+biçiminde tanımlanmıştır. Bir sürüm, 7 gün içinde aynı \texttt{x.y} serisinde en fazla 10 yeni commit içeren bir düzeltme sürümü çıkmışsa veya içerdiği bir değişiklik geri alınmışsa başarısız sayılmıştır. Bu vekil bir ölçüdür, üretimdeki arızaları doğrudan göstermez.
+
+\begin{table*}[t]
+\caption{{\normalfont\scriptsize DEPO BAZINDA DAL ÖMRÜ, ÇATIŞMA VE DIŞARIDA BIRAKMA SONUÇLARI}\\ {\normalfont\footnotesize\itshape Branch lifetime, conflicts and leave-one-repository-out results per repository}}
+\label{tab:depo}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{@{}llrrrrcccc@{}}
+\toprule
+& & & Dal ömrü & Senkronlu & Çatışmalı & Dal ömrü OR & \multicolumn{3}{c}{LOOCV (depo dışarıda)} \\
+\cmidrule(l){8-10}
+Strateji & Depo & PR & medyanı (gün) & PR (\%) & PR (\%) & (\%95 GA) & AUC & Tahmin, ana (\%) & Tahmin, sade (\%) \\
+\midrule
+\input{tablo_depo}
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.96\textwidth}{\scriptsize OR: $\ln(1+T)$ bir birim arttığında çatışma odds oranı; her depo için PR boyutu kontrol edilerek ayrı kurulan lojistik regresyondan alınmıştır. AUC sade modele aittir. Tahmin sütunları, model o depoyu hiç görmeden kurulduğunda öngörülen ortalama çatışma oranıdır ve Çatışmalı PR sütunuyla karşılaştırılmalıdır.}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{sekil_dal_omru}
+\caption{Süreye göre çatışma yaşayan PR oranı: (a) toplam dal ömrü, (b) ilk senkrona kadar geçen süre. Hata çubukları \%95 GA'dır, yatay eksen logaritmiktir. \ing{Share of pull requests with a conflict by total branch lifetime and by time to first synchronization.}}
+\label{fig:omur}
+\end{figure*}
+
+\subsection{Kapalı Formlu Model}
+Little Yasası'na~\cite{little1961} göre aynı anda açık olan ortalama PR sayısı $L=\lambda W$ ile verilir; $\lambda$ günlük birleşme hızı, $W$ ortalama PR ömrüdür. Açık her PR'ın birim zamanda sabit bir hızla ($\kappa$) çatışma ürettiği varsayılırsa, $T$ gün yaşayan bir dalda çatışma sayısı Poisson dağılır ve en az bir çatışma olasılığı
+\begin{equation}
+P = 1 - e^{-\kappa L T}
+\label{eq:dogrusal}
+\end{equation}
+olur. Bu biçim riskin $L$ ve $T$ ile doğru orantılı biriktiğini varsaymaktadır. Varsayımı gevşetmek için üsler veriden tahmin edilmiş ve değişen satır sayısı $S$ eklenmiştir:
+\begin{equation}
+P = 1 - e^{-\kappa L^{a} T^{b} S^{c}}
+\label{eq:uslu}
+\end{equation}
+İki modelde de $\kappa$ depoya özgüdür. Parametreler en çok olabilirlikle, güven aralıkları yazar düzeyinde kümelenmiş standart hatalarla hesaplanmıştır.
+
+\subsection{İstatistiksel Analiz}
+Ana model, depo için rastgele kesişim içeren lojistik regresyondur. Açıklayıcı değişkenler $\ln(1+T)$, strateji, değişen satır ve dosya sayısı, açık PR sayısı ve aylık aktif yazar sayısıdır. Model Gauss-Hermite yöntemiyle kestirilmiş ve R'daki \texttt{lme4} paketiyle aynı katsayıları verdiği doğrulanmıştır. H2 için $\ln(1+T)$ üzerinde 2 günde kırılan parçalı regresyon kurulmuş, 1, 3 ve 5 günlük kırılmalar duyarlılık için denenmiştir. Depo sayısı az olduğundan strateji farkı, etiketlerin depolar arasındaki tüm olası dağılımlarını deneyen permütasyon testiyle de sınanmıştır. İkili karşılaştırmalarda Holm düzeltmesi, genellenebilirlik için her turda bir depoyu dışarıda bırakan çapraz doğrulama (LOOCV), çatışan dosya sayısı için ek olarak negatif binom regresyon kullanılmıştır.
+
+Üç karar sonuçlar görüldükten sonra alınmıştır: üslü model~(\ref{eq:uslu}), yazar ve açık PR sayısını içermeyen sade LOOCV modeli ve element-android deposunun az veri nedeniyle Rocket.Chat ile değiştirilmesi. Bu sonuçlar keşifsel olarak okunmalıdır.
+
+\section{BULGULAR (\ing{Results})}
+\begin{table}[t]
+\caption{{\normalfont\scriptsize RASTGELE ETKİLİ LOJİSTİK REGRESYON (ANA MODEL)}\\ {\normalfont\footnotesize\itshape Random-effects logistic regression (main model)}}
+\label{tab:model}
+\centering
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Değişken & OR & \%95 GA & $p$ \\
+\midrule
+\input{tablo_model}
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.95\columnwidth}{\scriptsize Strateji için karşılaştırma grubu GitHub Flow'dur. $\dagger$: logaritması alınmış ve standartlaştırılmıştır; OR bir standart sapmalık artışa aittir.}
+\end{table}
+
+\begin{table}[t]
+\caption{{\normalfont\scriptsize PARÇALI REGRESYON: KIRILMA ÖNCESİ VE SONRASI OR}\\ {\normalfont\footnotesize\itshape Piecewise regression: odds ratio before and after the knot}}
+\label{tab:parcali}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Süre ölçüsü & Kırılma (gün) & Önce & Sonra (\%95 GA) & $p$ \\
+\midrule
+\input{tablo_parcali}
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.95\columnwidth}{\scriptsize $p$: eğim değişimi için olabilirlik oranı testi.}
+\end{table}
+
+\subsection{Dal Ömrü ve Çatışma (H1)}
+İncelenen \nPR{} PR'ın \nCatisma'ında (\%\oranCatisma) en az bir çatışma görülmüştür. Depolar birbirinden çok farklıdır (Tablo~\ref{tab:depo}); boş modelde depo düzeyinin değişkenlikteki payı (ICC) \icc'tir.
+
+Dal ömrü uzadıkça çatışma oranı üç stratejide de yükselmektedir (Şekil~\ref{fig:omur}a). Ana modelde (Tablo~\ref{tab:model}) dal ömrünün odds oranı \orOmur'dir; bu, $1+T$ iki katına çıktığında çatışma odds'unun yaklaşık \orIkiKat{} katına çıkmasına karşılık gelir. Depolar ayrı ayrı incelendiğinde oran \orDepoMin{} ile \orDepoMax{} arasında değişmekte ve \nDepo{} deponun hepsinde 1'in üzerinde kalmaktadır. Depo içi Spearman korelasyonları da tamamında pozitiftir (\rhoMin--\rhoMax). Çatışan dosya sayısı için kurulan negatif binom regresyon aynı yönü vermektedir (oran \irrOmur; \%95 GA \irrOmurAlt--\irrOmurUst).
+
+Bu ilişkinin bir bölümü ters yönden geliyor olabilir, çünkü çatışma çözmek dalın ömrünü uzatmaktadır. Dal ömrü ilk senkrona kadar ölçüldüğünde odds oranı \orSenkron'e (\%95 GA \orSenkronAlt--\orSenkronUst) düşmekte ancak 1'in üzerinde kalmaktadır. Bulgular H1 ile uyumludur.
+
+\subsection{2 Günlük Eşik (H2)}
+Toplam dal ömrü kullanıldığında 2 günde bir kırılma görülmekte, ancak yönü beklenenin tersine çıkmaktadır (Tablo~\ref{tab:parcali}): Odds oranı kırılmadan önce \kirOnce, sonra \kirSonra'dır. Riskin artışı 2 günden sonra hızlanmamakta, yavaşlamaktadır. 1 günlük kırılma veriye daha iyi uymaktadır (AIC \kirAicBir{} ve \kirAicIki), yani 2 günün ayrıcalıklı bir yeri yoktur.
+
+Dal ömrü ilk senkrona kadar ölçüldüğünde kırılma tamamen kaybolmaktadır; 2 gün için $p=\kirP$'dir ve denenen dört noktanın hiçbirinde anlamlı bir eğim değişimi yoktur. İlk ölçüdeki kırılmanın, çatışma çözme süresinin dal ömrüne karışmasından kaynaklandığı düşünülmektedir. H2 desteklenmemiştir.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{sekil_poisson}
+\caption{Doğrusal ve üslü Poisson modellerinin gözlenen çatışma oranlarına uyumu. \ing{Fit of the linear and power-form Poisson models.}}
+\label{fig:poisson}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{sekil_tornado}
+\caption{Üslü modelde girdilerin $\pm$\%25 değişiminin çatışma olasılığına etkisi. \ing{Tornado chart: effect of $\pm$25\% input changes.}}
+\label{fig:tornado}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{sekil_olgunluk}
+\caption{Tipik (medyan) depo için olgunluk eşik haritası: dal ömrü ile (a) eşzamanlı açık PR sayısı ve (b) PR boyutu düzleminde çatışma olasılığı. Kesikli çizgi 2 günü yalnızca referans olarak göstermektedir. \ing{Maturity threshold map for a typical repository.}}
+\label{fig:harita}
+\end{figure*}
+
+\subsection{Strateji Farkı (H3)}
+Ham verilerde GitFlow'un çatışma odds'u GitHub Flow'un \gfHam{} katıdır (Holm düzeltmeli $p=\gfHamP$). Dal ömrü, PR boyutu ve diğer değişkenler eklendiğinde bu oran küçülmemiş, \gfDuz'e (\%95 GA \gfDuzAlt--\gfDuzUst) çıkmıştır. TBD benzeri depolar için de oran \tbdHam'den \tbdDuz'a yükselmiştir. H3 desteklenmemiştir.
+
+Farkın kendisi de kesin değildir: Güven aralıkları çok geniştir ve permütasyon testi farkı rastlantıdan ayıramamaktadır (ham $p=\permHam$, düzeltilmiş $p=\permDuz$). Bir ipucu senkron alışkanlığıdır: PR'ların senkron birleştirme içerme oranı depolar arasında \%\senkronMin{} ile \%\senkronMax{} arasında değişmektedir. Yalnızca senkron içeren \nSenkron{} PR'a bakıldığında GitFlow'un GitHub Flow'a oranı \gfSenkron'e (\gfSenkronAlt--\gfSenkronUst), TBD benzeri akışınki \tbdSenkron'e (\tbdSenkronAlt--\tbdSenkronUst) inmektedir. Planda yer almayan bu karşılaştırma, stratejiden çok dalların ne sıklıkla güncellendiğinin belirleyici olabileceğini düşündürmektedir.
+
+\subsection{Kapalı Formlu Modelin Uyumu}
+Little Yasası ile hesaplanan açık PR sayısı, haftalık sayımlardan depoya göre en fazla \%\littleMax{} sapmaktadır. Çatışma tarafında ise doğrusal biçim~(\ref{eq:dogrusal}) veriye uymamıştır. Şekil~\ref{fig:poisson}'te görüldüğü gibi bu biçim kısa dallarda riski düşük, uzun dallarda yüksek tahmin etmektedir: 12--24 saatlik dallarda gözlenen oran \%\kalKisaGoz{} iken tahmin \%\kalKisaDog, 50 günü aşan dallarda gözlenen \%\kalUzunGoz{} iken tahmin \%\kalUzunDog'dir. Üslü biçim~(\ref{eq:uslu}) ile AIC \aicDogrusal'ten \aicUslu'e düşmüş ve tahminler gözlenen oranlara yaklaşmıştır.
+
+Tahmin edilen üsler dal ömrü için $b=\usT$ (\usTAlt--\usTUst), PR boyutu için $c=\usS$ (\usSAlt--\usSUst) ve açık PR sayısı için $a=\usL$'tür (\usLAlt--\usLUst). Dal ömrünün üssünün 1'den küçük olması, riskin günle doğru orantılı değil, karekökten biraz yavaş arttığını göstermektedir. Olası bir neden, daldaki çalışmanın çoğunun ilk günlerde yapılması ve dalın sonrasında beklemesidir. Açık PR sayısının üssü ise sıfırdan ayırt edilememektedir.
+
+Tornado grafiği (Şekil~\ref{fig:tornado}) depoların medyan değerlerinden oluşan tipik bir PR için çizilmiştir ($T=\tabanT$ gün, $S=\tabanS$ satır, $\lambda=\tabanLambda$ PR/gün, $W=\tabanW$ gün; taban olasılık \%\torTaban). En büyük etki deponun taban çatışma hızı $\kappa$'dadır (\%\torKDusuk--\torKYuksek). Ekibin yönetebileceği girdilerden dal ömrü (\%\torTDusuk--\torTYuksek) ve PR boyutu (\%\torSDusuk--\torSYuksek) öne çıkmakta, birleşme hızı ve ortalama PR ömrünün etkisi sınırlı kalmaktadır.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{sekil_teslim_cfr}
+\caption{Depolara göre (a) medyan dal ömrü ve değişiklik teslim süresi, (b) değişiklik başarısızlık oranı. \ing{Median branch lifetime, lead time for changes and change failure rate per repository.}}
+\label{fig:teslim}
+\end{figure*}
+
+\subsection{Olgunluk Eşik Haritası}
+H2 desteklenmediği için Şekil~\ref{fig:harita}'teki haritanın sınırları gün yerine çatışma olasılığına göre (\%5, \%10 ve \%20) çizilmiştir. Harita 2 günün tek başına iyi bir sınır olmadığını göstermektedir: 2 günlük bir dalın çatışma olasılığı 10 satırlık PR'da \%\ikiGunOn, 1\,000 satırlık PR'da \%\ikiGunBin'tür. Yarım günlük 1\,000 satırlık bir PR (\%\yarimGunBin), 10 günlük 10 satırlık bir PR'dan (\%\onGunOn) daha risklidir. Depolar arasındaki fark da büyüktür. Medyan boyutta bir PR için \%10 sınırına nf-core/tools'ta \esikNfcore, vscode'da \esikVscode, sympy'de ise yaklaşık \esikSympy{} günde ulaşılmaktadır. Bu nedenle harita hazır bir sınır değil, her deponun kendi $\kappa$ değeriyle yeniden çizeceği bir şablon olarak kullanılmalıdır.
+
+\subsection{Değişiklik Teslim Süresi ve CFR}
+Medyan değişiklik teslim süresi brew'da \teslimBrew{} gün, sympy'de \teslimSympy{} gündür (Şekil~\ref{fig:teslim}a). Bu fark dal ömründen çok sürüm takvimiyle ilişkili görünmektedir. Depoya göre, tipik bir PR'ın teslim süresinin \%\beklemeMin--\beklemeMax'ü birleştirmeden sonra sürüm beklenirken geçmektedir. En belirgin örnek vscode'dur: Medyan dal ömrü \omurVscodeDk{} dakika olmasına rağmen değişiklik kararlı sürüme \teslimVscode{} günde ulaşmaktadır. Bu nedenle sürüm sıklığı değişmeden yalnızca dalları kısaltmanın teslim süresini belirgin biçimde azaltması beklenmemelidir.
+
+CFR woocommerce-ios'ta \%\cfrWoo, vscode'da \%\cfrVscode'tir (Şekil~\ref{fig:teslim}b) ve stratejiye göre belirgin bir sıralama göstermemektedir. vscode'daki yüksek değer, sürümlerin ardından sık sık küçük düzeltme sürümleri yayımlanmasından gelmektedir; 10 commit sınırı 5 ve 20 yapıldığında \%\cfrVscodeBes{} ve \%\cfrVscodeYirmi{} olmaktadır. axom, bat ve sympy üç yılda yalnızca \azSurumAlt--\azSurumUst{} sürüm çıkardığından bu depoların \%0 değeri yorumlanmamalıdır.
+
+\subsection{Yeni Bir Depoya Genelleme}
+Model, görmediği bir depoda çatışmalı PR'ları iyi sıralamaktadır (depo medyan AUC \aucMedyan; \aucMin--\aucMax), ancak çatışma oranının düzeyini tahmin etmekte zayıftır. Ana modelin Brier skoru (\brierAna), herkese aynı oranı atayan taban tahminden (\brierTaban) kötüdür. Başlıca neden vscode'dur: Yazar sayısının etkisi bu kadar büyük bir ekibe taşınamadığından gözlenen \%\vscodeGoz{} yerine \%\vscodeAna{} öngörülmektedir. Yazar ve açık PR sayısını içermeyen sade modelde tahmin \%\vscodeSade'e, Brier skoru \brierSade'ye inmektedir. Sade model bu sorun görüldükten sonra eklendiği için sonucu keşifseldir.
+
+\section{TARTIŞMA (\ing{Discussion})}
+\subsection{Proje Yönetimi Açısından Değerlendirme}
+\begin{table}[t]
+\caption{{\normalfont\scriptsize BULGULARIN SÜREÇ STANDARTLARIYLA İLİŞKİSİ}\\ {\normalfont\footnotesize\itshape Relation of the findings to process standards}}
+\label{tab:standart}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{22mm}>{\raggedright\arraybackslash}p{21mm}>{\raggedright\arraybackslash}p{13mm}>{\raggedright\arraybackslash}p{22mm}@{}}
+\toprule
+Uygulama & CMMI V3.0 & PMBOK 8 & ISO/IEC 33061 \\
+\midrule
+Dal ömrü ve PR boyutu kuralı & Konfigürasyon Yönetimi & Kapsam & Konfigürasyon yönetimi \\
+Çatışma olasılığı eşiği & Risk ve Fırsat Yönetimi & Risk & Risk yönetimi \\
+Düzenli senkron ve birleştirme & Ürün Entegrasyonu & Kaynaklar & Entegrasyon \\
+Teslim süresi ve CFR takibi & Performans ve Ölçüm Yönetimi & Çizelge & Ölçme \\
+\bottomrule
+\end{tabular}
+\end{table}
+Bulgular, strateji değiştirmenin tek başına çatışma riskini azaltacağına dair bir kanıt sunmamaktadır. Dal ömrü ve PR boyutu her üç stratejide de riskle ilişkilidir ve ekip tarafından doğrudan yönetilebilir. Üç pratik öneri çıkarılabilir: (i) gün sınırı yerine deponun kendi verisinden hesaplanan bir çatışma olasılığı eşiği kullanmak, (ii) uzun süren işlerde PR'ı küçük tutmak ve (iii) teslim süresi için önce sürüm sıklığına bakmak.
+
+Önerilerin süreç standartlarındaki karşılığı Tablo~\ref{tab:standart} üzerinde verilmiştir; eşleme yazarın yorumudur. CMMI V3.0~\cite{cmmi2023} konfigürasyon yönetimi ile ürün entegrasyonunu ayrı uygulama alanları olarak ele alır, PMBOK'un 8.~baskısı~\cite{pmbok2025} riski yedi performans alanından biri sayar. SPICE tarafında ISO/IEC 15504'ün yerini ISO/IEC 330xx ailesi almıştır: Süreç yeteneği ISO/IEC 33020~\cite{iso33020} ile ölçülür, yazılım süreçleri için değerlendirme modeli 15504-5'in yerine geçen ISO/IEC TS 33061'de~\cite{iso33061} verilir. Yazılı bir dal kuralı ile ölçülen bir çatışma eşiğine göre yönetim arasındaki fark, bu çerçevedeki düşük ve yüksek yetenek düzeylerine benzetilebilir.
+
+\subsection{Sınırlılıklar}
+Çalışma gözlemseldir; bulgular nedensellik değil ilişki göstermektedir. Rebase ile çözülen çatışmalar git geçmişinde iz bırakmadığından ölçülen oranlar alt sınırdır. Yalnızca metinsel çatışmalar ölçülmüştür, derleme ve test çatışmaları~\cite{shen2023} kapsam dışıdır. \nDepo{} depo strateji düzeyinde az sayıda kümedir ve TBD benzeri üç depodan ikisi aynı kuruluşa aittir. H3'ün desteklenmemesi bu nedenle stratejinin etkisiz olduğu anlamına gelmez. element-android eklendiğinde dal ömrünün odds oranı değişmemekte (\androidOmur), GitFlow'un oranı \androidGf'e inmektedir. Bütün depolar açık kaynaktır, sonuçlar kapalı kaynak ekiplerde ayrıca sınanmalıdır.
+
+\section{SONUÇ (\ing{Conclusion})}
+Bu çalışmada \nDepo{} depoda \nPR{} PR üzerinden dallanma stratejisi, dal ömrü ve entegrasyon riski incelenmiştir. Dal ömrü bütün depolarda çatışmayla aynı yönde ilişkilidir (H1). 2 günlük eşik desteklenmemiş (H2), dal ömrü ve PR boyutu hesaba katıldığında strateji farkının küçüldüğü de gösterilememiştir (H3). Kapalı formlu modelde riskin dal ömrüyle doğru orantılı değil, yaklaşık \usT{} üssüyle arttığı görülmüştür. Değişiklik teslim süresinin büyük bölümü ise birleştirmeden sonra sürüm beklenirken geçmektedir.
+
+Sonuçlar, ``dal en fazla 2 gün yaşasın'' gibi genel bir kural yerine dal ömrü ile PR boyutunun birlikte ve deponun kendi verisine göre yönetilmesi gerektiğine işaret etmektedir. Gelecek çalışmalarda depo sayısının artırılması ve eşik haritasının bir CI adımı olarak denenmesi planlanmaktadır.
+
+\section*{YAPAY ZEKA KULLANIM BEYANI}
+Bu çalışmanın hazırlanmasında Claude (Anthropic) aracından kod iskeleti, grafik/dizgi düzeni ve taslak metin iyileştirme aşamalarında yardımcı araç olarak yararlanılmıştır. Araştırma tasarımının kurulması, veri toplama ve ölçüm betiklerinin çalıştırılması, bulguların doğrulanması, kaynakların teyidi ve yorumlanması yazar tarafından gerçekleştirilmiş; tüm analizlerin ve metnin akademik sorumluluğu yazara aittir.
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

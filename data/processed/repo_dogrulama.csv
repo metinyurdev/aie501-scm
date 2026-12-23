@@ -1,0 +1,12 @@
+repo,strateji,pr_birlestirme,birlestirme_pct,senkron_pct,dal_omru_medyan_gun,develop,main,release_dali,api_boyut_mb,pr_orneklem,pr_omru_medyan_gun,pr_2gun_alti_pct,iki_ebeveynli_pr_pct,uyari
+element-hq/element-x-android,GitFlow,1300,54.83,15.69,0.73,develop,main,1,129.29,819,0.61,78.75,60.88,
+element-hq/element-android,GitFlow,386,70.96,16.84,2.98,develop,main,3,218.58,202,2.94,42.57,85.15,
+nf-core/tools,GitFlow,886,77.58,43.91,0.86,dev,main,0,222.38,761,0.92,60.84,93.43,
+LLNL/axom,GitFlow,383,82.54,48.3,6.91,develop,main,0,75.4,427,3.85,41.22,92.51,
+cli/cli,GitHub Flow,768,68.69,17.45,1.49,,trunk,0,83.06,934,1.97,50.21,69.38,
+Homebrew/brew,GitHub Flow,5040,100.0,1.45,0.13,,main,0,135.42,991,0.3,84.06,99.9,
+sympy/sympy,GitHub Flow,1383,99.21,11.21,1.18,,master,0,193.97,1207,1.12,59.65,99.01,
+sharkdp/bat,GitHub Flow,198,37.64,18.69,1.99,,master,1,36.45,292,3.51,44.52,57.53,az birleştirme
+microsoft/vscode,TBD benzeri,4403,17.0,19.99,0.07,,main,146,1732.29,1431,0.03,89.94,18.31,
+woocommerce/woocommerce-ios,TBD benzeri,4394,99.68,39.83,1.02,,trunk,7,607.13,1373,0.94,70.5,99.93,
+Automattic/pocket-casts-ios,TBD benzeri,1530,99.93,40.59,1.86,,trunk,5,203.82,1403,0.85,71.06,100.0,

@@ -1,0 +1,963 @@
+repo,strateji,surum,yeni_commit,hotfix,geri_alma,tarih,basarisiz
+element-hq/element-x-android,GitFlow,0.1.0,2291,False,False,2023-07-19 14:43:53+00:00,False
+element-hq/element-x-android,GitFlow,0.1.2,251,False,False,2023-08-16 15:12:52+00:00,False
+element-hq/element-x-android,GitFlow,0.1.4,153,True,False,2023-08-28 13:35:01+00:00,True
+element-hq/element-x-android,GitFlow,0.1.5,6,False,False,2023-08-28 15:19:03+00:00,False
+element-hq/element-x-android,GitFlow,0.1.6,75,False,True,2023-09-04 14:13:57+00:00,True
+element-hq/element-x-android,GitFlow,0.2.0,234,False,False,2023-09-18 19:06:16+00:00,False
+element-hq/element-x-android,GitFlow,0.2.1,29,False,False,2023-09-20 16:13:45+00:00,False
+element-hq/element-x-android,GitFlow,0.2.2,53,False,False,2023-09-21 21:10:57+00:00,False
+element-hq/element-x-android,GitFlow,0.2.3,32,False,False,2023-09-27 12:22:17+00:00,False
+element-hq/element-x-android,GitFlow,0.2.4,144,False,False,2023-10-12 09:05:47+00:00,False
+element-hq/element-x-android,GitFlow,0.3.0,281,False,False,2023-10-31 22:30:52+00:00,False
+element-hq/element-x-android,GitFlow,0.3.1,125,False,False,2023-11-09 16:17:38+00:00,False
+element-hq/element-x-android,GitFlow,0.3.2,102,False,False,2023-11-22 09:34:30+00:00,False
+element-hq/element-x-android,GitFlow,0.4.0,400,False,False,2023-12-22 12:23:22+00:00,False
+element-hq/element-x-android,GitFlow,0.4.1,161,False,False,2024-01-17 10:24:11+00:00,False
+element-hq/element-x-android,GitFlow,0.4.2,127,False,False,2024-01-31 09:08:31+00:00,False
+element-hq/element-x-android,GitFlow,0.4.3,161,True,False,2024-02-14 14:46:35+00:00,True
+element-hq/element-x-android,GitFlow,0.4.4,5,False,False,2024-02-15 10:08:23+00:00,False
+element-hq/element-x-android,GitFlow,0.4.5,159,False,False,2024-02-28 10:11:59+00:00,False
+element-hq/element-x-android,GitFlow,0.4.6,130,False,False,2024-03-15 14:20:56+00:00,False
+element-hq/element-x-android,GitFlow,0.4.7,42,False,False,2024-03-26 15:45:08+00:00,False
+element-hq/element-x-android,GitFlow,0.4.8,124,False,False,2024-04-10 14:16:05+00:00,False
+element-hq/element-x-android,GitFlow,0.4.9,21,False,False,2024-04-12 13:44:56+00:00,False
+element-hq/element-x-android,GitFlow,0.4.10,52,False,False,2024-04-17 06:24:41+00:00,False
+element-hq/element-x-android,GitFlow,0.4.12,289,False,False,2024-05-13 15:35:40+00:00,False
+element-hq/element-x-android,GitFlow,0.4.13,82,False,False,2024-05-22 09:48:10+00:00,False
+element-hq/element-x-android,GitFlow,0.4.14,253,False,False,2024-06-07 12:08:48+00:00,False
+element-hq/element-x-android,GitFlow,0.4.15,136,False,False,2024-06-19 12:27:06+00:00,False
+element-hq/element-x-android,GitFlow,0.4.16,197,False,False,2024-07-04 16:01:21+00:00,False
+element-hq/element-x-android,GitFlow,0.5.0,115,False,False,2024-07-24 12:37:51+00:00,False
+element-hq/element-x-android,GitFlow,0.5.1,187,False,False,2024-08-28 14:50:25+00:00,False
+element-hq/element-x-android,GitFlow,0.5.2,79,False,False,2024-09-05 15:46:43+00:00,False
+element-hq/element-x-android,GitFlow,0.5.3,65,False,False,2024-09-10 07:28:14+00:00,False
+element-hq/element-x-android,GitFlow,0.6.0,19,False,False,2024-09-12 13:05:17+00:00,False
+element-hq/element-x-android,GitFlow,0.6.1,41,True,False,2024-09-17 12:00:40+00:00,True
+element-hq/element-x-android,GitFlow,0.6.2,9,False,False,2024-09-17 18:05:21+00:00,False
+element-hq/element-x-android,GitFlow,0.6.3,56,False,False,2024-09-19 08:36:40+00:00,False
+element-hq/element-x-android,GitFlow,0.6.4,71,False,False,2024-09-25 15:50:01+00:00,False
+element-hq/element-x-android,GitFlow,0.6.5,151,False,False,2024-10-09 07:39:16+00:00,False
+element-hq/element-x-android,GitFlow,0.7.0,31,False,False,2024-10-10 18:33:41+00:00,False
+element-hq/element-x-android,GitFlow,0.7.1,136,False,False,2024-10-25 09:53:38+00:00,False
+element-hq/element-x-android,GitFlow,0.7.2,19,False,False,2024-10-29 13:58:20+00:00,False
+element-hq/element-x-android,GitFlow,0.7.3,124,False,False,2024-11-08 16:03:21+00:00,False
+element-hq/element-x-android,GitFlow,0.7.4,64,False,False,2024-11-20 10:36:02+00:00,False
+element-hq/element-x-android,GitFlow,0.7.5,156,False,False,2024-12-06 10:55:41+00:00,False
+element-hq/element-x-android,GitFlow,0.7.6,203,False,False,2024-12-20 13:41:31+00:00,False
+element-hq/element-x-android,GitFlow,25.02.0,212,False,False,2025-02-04 10:47:47+00:00,False
+element-hq/element-x-android,GitFlow,25.03.0,136,False,False,2025-02-27 14:05:59+00:00,False
+element-hq/element-x-android,GitFlow,25.03.1,43,False,False,2025-03-06 15:58:52+00:00,False
+element-hq/element-x-android,GitFlow,25.03.2,104,False,False,2025-03-21 14:04:32+00:00,False
+element-hq/element-x-android,GitFlow,25.03.3,18,False,False,2025-03-26 10:48:19+00:00,False
+element-hq/element-x-android,GitFlow,25.03.4,11,False,False,2025-03-27 10:27:57+00:00,False
+element-hq/element-x-android,GitFlow,25.04.0,54,False,False,2025-04-08 13:49:56+00:00,False
+element-hq/element-x-android,GitFlow,25.04.1,19,True,False,2025-04-11 14:07:18+00:00,True
+element-hq/element-x-android,GitFlow,25.04.2,2,False,False,2025-04-17 09:58:13+00:00,False
+element-hq/element-x-android,GitFlow,25.04.3,35,False,False,2025-04-23 09:11:15+00:00,False
+element-hq/element-x-android,GitFlow,25.05.0,37,True,False,2025-05-06 13:58:19+00:00,True
+element-hq/element-x-android,GitFlow,25.05.1,8,False,False,2025-05-08 11:10:34+00:00,False
+element-hq/element-x-android,GitFlow,25.05.2,11,True,False,2025-05-12 14:43:38+00:00,True
+element-hq/element-x-android,GitFlow,25.05.3,2,False,False,2025-05-12 15:11:01+00:00,False
+element-hq/element-x-android,GitFlow,25.05.4,32,False,False,2025-05-21 15:45:13+00:00,False
+element-hq/element-x-android,GitFlow,25.06.0,50,False,False,2025-06-03 13:44:39+00:00,False
+element-hq/element-x-android,GitFlow,25.06.1,36,True,False,2025-06-09 10:33:35+00:00,True
+element-hq/element-x-android,GitFlow,25.06.2,9,False,False,2025-06-10 18:13:42+00:00,False
+element-hq/element-x-android,GitFlow,25.06.3,85,False,False,2025-06-19 10:31:55+00:00,False
+element-hq/element-x-android,GitFlow,25.07.0,156,False,False,2025-07-04 14:50:29+00:00,False
+element-hq/element-x-android,GitFlow,25.07.1,69,False,False,2025-07-15 15:03:03+00:00,False
+element-hq/element-x-android,GitFlow,25.08.0,65,True,False,2025-08-01 11:53:27+00:00,True
+element-hq/element-x-android,GitFlow,25.08.1,9,False,False,2025-08-06 10:42:22+00:00,False
+element-hq/element-x-android,GitFlow,25.08.2,31,False,False,2025-08-08 10:05:13+00:00,False
+element-hq/element-x-android,GitFlow,25.08.3,70,False,False,2025-08-14 10:46:41+00:00,False
+element-hq/element-x-android,GitFlow,25.08.4,106,False,True,2025-08-26 13:22:05+00:00,True
+element-hq/element-x-android,GitFlow,25.09.0,7,False,False,2025-08-27 08:15:35+00:00,False
+element-hq/element-x-android,GitFlow,25.09.1,76,False,False,2025-09-09 17:00:57+00:00,False
+element-hq/element-x-android,GitFlow,25.09.2,145,False,False,2025-09-24 12:35:49+00:00,False
+element-hq/element-x-android,GitFlow,25.10.0,197,False,False,2025-10-09 16:25:31+00:00,False
+element-hq/element-x-android,GitFlow,25.10.1,131,False,True,2025-10-21 12:15:20+00:00,True
+element-hq/element-x-android,GitFlow,25.11.0,2,False,False,2025-11-03 11:32:24+00:00,False
+element-hq/element-x-android,GitFlow,25.11.2,173,False,False,2025-11-05 10:54:03+00:00,False
+element-hq/element-x-android,GitFlow,25.11.3,216,False,False,2025-11-21 14:28:18+00:00,False
+element-hq/element-x-android,GitFlow,25.12.0,113,False,False,2025-12-03 09:42:22+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.2.2,2,False,False,2023-01-24 20:45:54+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.3.6,3,False,False,2023-01-24 20:48:36+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.4.2,7,False,False,2023-01-25 17:17:13+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.4.3,5,False,False,2023-02-14 07:48:22+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.4.4,2,False,False,2023-03-08 21:39:53+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.0.0,371,False,False,2023-03-09 19:48:12+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.4.5,4,False,False,2023-03-16 18:25:51+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.0.1,6,False,False,2023-03-23 03:39:59+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.1.0,11,True,False,2023-03-29 21:30:53+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.0.2,2,False,False,2023-04-04 20:50:02+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.1.1,2,False,False,2023-04-04 22:52:01+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.4.6,3,True,False,2023-04-13 03:34:49+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.0.3,6,True,False,2023-04-13 03:37:22+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.1.2,8,True,False,2023-04-13 03:40:14+00:00,True
+RocketChat/Rocket.Chat,GitFlow,5.3.7,4,False,False,2023-04-17 15:06:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,5.4.7,3,True,False,2023-04-17 15:09:00+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.0.4,3,True,False,2023-04-17 15:10:57+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.1.3,2,True,False,2023-04-17 15:19:28+00:00,True
+RocketChat/Rocket.Chat,GitFlow,5.4.8,4,False,False,2023-04-20 21:53:32+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.0.5,3,False,False,2023-04-20 22:02:39+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.1.4,2,True,False,2023-04-20 22:31:50+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.1.5,2,False,False,2023-04-24 20:06:38+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.0.6,2,False,False,2023-05-02 21:36:05+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.1.6,2,True,False,2023-05-05 21:30:17+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.0.7,4,True,False,2023-05-12 21:17:32+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.1.7,4,True,False,2023-05-12 21:22:25+00:00,True
+RocketChat/Rocket.Chat,GitFlow,5.4.9,2,True,False,2023-05-12 21:27:13+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.2.0,400,True,False,2023-05-16 00:09:55+00:00,True
+RocketChat/Rocket.Chat,GitFlow,5.4.10,2,False,False,2023-05-17 13:40:48+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.0.8,2,False,False,2023-05-17 13:44:19+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.1.8,2,False,False,2023-05-17 13:52:28+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.1,2,True,False,2023-05-17 17:56:54+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.2.2,2,False,False,2023-05-19 20:13:38+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.3,11,True,False,2023-06-05 22:17:50+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.2.4,5,True,False,2023-06-07 04:23:01+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.2.5,2,False,False,2023-06-08 03:17:30+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.6,13,True,False,2023-06-15 02:42:03+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.2.8,7,False,False,2023-06-21 15:27:59+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.9,13,False,False,2023-07-05 17:35:36+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.10,6,False,False,2023-07-13 18:00:57+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.11,3,False,False,2023-07-26 17:09:46+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.0,457,False,False,2023-08-02 21:23:03+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.2.12,7,False,False,2023-08-11 01:59:23+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.1,10,False,False,2023-08-11 03:46:13+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.2,6,False,False,2023-08-22 21:59:04+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.3,6,False,False,2023-08-31 20:44:13+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.4,9,True,False,2023-09-09 04:26:54+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.3.5,5,True,False,2023-09-12 20:45:22+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.3.6,3,True,False,2023-09-14 23:58:06+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.3.7,5,False,False,2023-09-18 17:22:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.8,4,True,False,2023-09-26 23:47:24+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.4.0,343,False,False,2023-09-27 16:50:34+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.9,5,True,False,2023-10-02 19:02:44+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.3.10,3,False,False,2023-10-06 16:27:15+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.4.1,13,False,False,2023-10-09 19:38:15+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.4.2,7,False,False,2023-10-17 01:56:18+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.4.3,7,True,False,2023-10-24 23:07:14+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.4.4,10,True,False,2023-10-27 00:39:49+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.4.5,6,False,False,2023-11-01 21:15:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.11,4,True,False,2023-11-15 04:31:33+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.4.6,6,True,False,2023-11-15 04:39:34+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.3.12,4,False,False,2023-11-17 18:33:42+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.4.7,4,True,False,2023-11-17 18:35:14+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.4.8,4,False,False,2023-11-21 00:13:42+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.0,349,False,False,2023-12-01 17:27:05+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.1,32,False,False,2023-12-26 17:05:25+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.4.9,3,False,False,2024-01-03 01:01:04+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.2,6,False,False,2024-01-03 02:43:55+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.3,5,False,False,2024-01-18 12:57:38+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.0,285,False,False,2024-02-07 01:23:02+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.1,10,False,False,2024-02-20 04:26:18+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.4,5,False,False,2024-02-26 21:10:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.2,5,True,False,2024-02-28 21:40:43+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.6.3,3,False,False,2024-03-06 13:55:14+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.4,5,True,False,2024-03-19 18:24:48+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.6.5,5,True,False,2024-03-21 15:57:08+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.5.5,4,False,False,2024-03-25 21:39:49+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.6,4,False,False,2024-03-25 21:54:12+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.0,208,False,False,2024-04-08 21:23:10+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.1,10,True,False,2024-04-24 00:32:21+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.6.7,10,False,False,2024-04-24 00:34:51+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.6,5,False,False,2024-04-24 00:48:36+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.2,3,False,False,2024-04-30 18:14:24+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.0,132,False,False,2024-05-12 01:27:48+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.7,3,False,False,2024-05-20 21:13:02+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.8,5,False,False,2024-05-20 21:29:58+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.3,6,False,False,2024-05-20 21:31:10+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.9.0,61,False,False,2024-06-02 23:57:05+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.1,5,True,False,2024-06-12 18:19:19+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.9.1,4,True,False,2024-06-12 19:25:46+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.7.4,5,True,False,2024-06-12 19:35:20+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.6.9,3,True,False,2024-06-12 20:51:03+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.9.2,4,False,False,2024-06-18 21:46:20+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.8,2,False,False,2024-06-19 04:10:49+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.2,2,False,False,2024-06-19 04:15:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.10,2,False,False,2024-06-19 04:16:00+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.5,2,False,False,2024-06-19 04:16:56+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.9.3,3,False,False,2024-06-28 03:45:29+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.3,3,False,False,2024-06-28 16:57:00+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.0,122,False,False,2024-07-10 02:18:05+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.11,5,True,False,2024-07-24 15:40:41+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.7.6,5,True,False,2024-07-24 15:40:53+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.8.4,5,True,False,2024-07-24 15:41:36+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.9.4,7,True,False,2024-07-24 15:45:40+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.10.1,7,True,False,2024-07-25 02:17:00+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.6.12,3,False,False,2024-07-29 16:07:32+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.5,3,False,False,2024-07-29 16:17:15+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.7,3,False,False,2024-07-29 16:17:21+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.9.5,3,False,False,2024-07-29 16:17:49+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.2,5,False,False,2024-07-31 23:10:19+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.11.0,115,True,False,2024-08-09 13:47:59+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.11.1,4,False,False,2024-08-16 00:45:08+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.3,4,True,False,2024-08-16 02:34:30+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.10.4,2,False,False,2024-08-16 17:23:22+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.11.2,9,False,False,2024-09-03 16:50:32+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.12.0,133,False,False,2024-09-05 13:30:26+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.6,3,False,False,2024-09-06 20:25:49+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.8,3,False,False,2024-09-06 20:26:06+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.9.6,4,True,False,2024-09-06 20:26:10+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.10.5,7,True,False,2024-09-06 21:04:02+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.12.1,6,False,False,2024-09-13 15:15:33+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.11.3,6,False,False,2024-09-13 16:25:49+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.6,5,False,False,2024-09-13 17:58:37+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.9.7,4,False,False,2024-09-13 18:56:46+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.8.7,4,False,False,2024-09-13 20:42:38+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.7.9,4,False,False,2024-09-13 20:43:07+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.13.0,96,False,False,2024-10-10 03:11:06+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.12.2,6,False,False,2024-10-10 21:49:39+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.0,292,False,False,2024-11-01 00:25:41+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.7,3,False,False,2024-11-11 12:42:11+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.6.13,3,False,False,2024-11-22 18:11:34+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.5.9,4,False,False,2024-11-22 20:45:53+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.3.13,5,False,False,2024-11-23 13:29:43+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.1.0,167,False,False,2024-12-04 00:23:13+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.12.3,3,False,False,2024-12-04 18:49:24+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.13.1,3,False,False,2024-12-04 19:38:58+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.8,3,False,False,2024-12-05 20:52:55+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.1,9,True,False,2024-12-10 22:29:52+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.0.2,2,True,False,2024-12-12 23:27:53+00:00,True
+RocketChat/Rocket.Chat,GitFlow,6.10.9,3,False,False,2024-12-16 16:33:46+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.3,3,False,False,2024-12-17 02:25:01+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.4,6,False,False,2025-01-06 00:42:03+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.2.0,111,False,False,2025-01-07 01:52:20+00:00,False
+RocketChat/Rocket.Chat,GitFlow,6.10.10,3,False,False,2025-01-08 19:20:48+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.5,2,False,False,2025-01-17 18:14:21+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.1.1,13,False,False,2025-01-17 18:15:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.2.1,4,False,False,2025-01-17 18:34:20+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.3.0,75,True,False,2025-01-31 22:22:26+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.3.1,4,False,False,2025-02-07 14:51:15+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.6,3,False,False,2025-02-07 14:51:37+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.1.2,5,False,False,2025-02-07 15:13:37+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.2.2,5,False,False,2025-02-07 15:17:07+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.7,3,True,False,2025-02-20 20:13:42+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.1.3,5,True,False,2025-02-20 23:39:04+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.2.3,3,True,False,2025-02-21 12:44:23+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.3.2,7,False,False,2025-02-21 15:14:59+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.2.4,2,True,False,2025-02-26 22:11:27+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.1.4,2,True,False,2025-02-26 22:11:33+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.0.8,2,True,False,2025-02-26 22:11:42+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.3.3,4,False,False,2025-03-01 00:25:32+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.1.5,3,False,False,2025-03-01 00:26:57+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.0.9,3,False,False,2025-03-01 00:27:09+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.2.5,3,False,False,2025-03-01 00:27:13+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.4.0,185,True,False,2025-03-05 15:55:08+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.4.1,3,False,False,2025-03-11 21:43:20+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.3.4,2,False,False,2025-03-11 21:43:49+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.5.0,127,True,False,2025-04-07 13:34:41+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.4.2,8,False,False,2025-04-08 22:08:47+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.5.1,4,False,False,2025-04-08 22:09:33+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.0,188,False,False,2025-05-13 18:52:19+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.1,3,False,False,2025-05-23 13:54:17+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.2,3,False,False,2025-05-30 20:47:39+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.0,118,False,False,2025-05-31 03:14:02+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.1.6,3,False,False,2025-06-06 21:36:12+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.2.6,3,False,False,2025-06-06 21:39:38+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.3.5,3,False,False,2025-06-06 21:51:51+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.4.3,4,False,False,2025-06-06 21:53:44+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.5.2,6,False,False,2025-06-06 21:55:07+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.3,3,False,False,2025-06-06 21:55:34+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.1,5,False,False,2025-06-12 17:42:28+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.2,7,True,False,2025-07-01 19:40:58+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.7.3,2,True,False,2025-07-02 23:40:24+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.7.4,3,False,False,2025-07-04 17:45:42+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.4,3,False,False,2025-07-07 11:28:14+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.3.6,5,False,False,2025-07-07 11:28:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.5.3,3,False,False,2025-07-07 11:28:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.4.4,3,False,False,2025-07-07 11:29:32+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.8.0,131,False,False,2025-07-08 14:50:13+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.5,9,True,False,2025-07-18 03:21:56+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.8.1,9,True,False,2025-07-18 03:22:09+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.8.2,2,False,False,2025-07-20 03:53:05+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.6,2,False,False,2025-07-20 03:53:19+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.8.3,5,False,False,2025-07-28 13:29:35+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.7,3,False,False,2025-07-28 13:40:44+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.9.0,110,True,False,2025-07-29 19:09:15+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.9.1,4,True,False,2025-08-05 16:59:45+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.8.4,3,False,False,2025-08-05 17:03:14+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.8,3,False,False,2025-08-05 17:06:10+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.5,2,False,False,2025-08-05 17:07:23+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.5.4,2,False,False,2025-08-05 17:09:22+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.4.5,2,False,False,2025-08-05 17:09:58+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.9.3,4,False,False,2025-08-11 20:01:59+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.10.0,135,False,False,2025-09-04 00:27:16+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.4.6,2,False,False,2025-09-23 23:31:41+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.5.5,2,False,False,2025-09-23 23:33:05+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.6.6,2,False,False,2025-09-23 23:36:19+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.7.9,2,False,False,2025-09-24 00:07:41+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.9.4,5,False,False,2025-09-24 00:08:12+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.10.1,8,True,False,2025-10-09 17:29:55+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.10.2,3,False,False,2025-10-15 22:38:04+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.9.5,3,False,False,2025-10-16 16:03:20+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.11.0,198,False,False,2025-10-17 18:38:20+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.10.3,5,False,False,2025-10-24 18:15:48+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.12.0,73,False,False,2025-10-31 19:37:23+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.10.4,5,False,False,2025-11-07 22:24:40+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.11.1,4,False,False,2025-11-07 22:24:52+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.12.1,4,False,False,2025-11-07 22:25:44+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.9.6,3,False,False,2025-11-21 11:42:47+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.11.2,6,False,False,2025-11-21 11:43:02+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.12.2,6,False,False,2025-11-21 11:43:55+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.10.5,6,False,False,2025-11-25 14:23:16+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.13.0,130,True,False,2025-12-05 01:46:57+00:00,True
+RocketChat/Rocket.Chat,GitFlow,7.13.1,3,False,False,2025-12-09 04:47:54+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.13.2,6,False,False,2025-12-19 20:13:59+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.11.3,5,False,False,2025-12-19 20:17:00+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.12.3,5,False,False,2025-12-19 20:24:27+00:00,False
+RocketChat/Rocket.Chat,GitFlow,7.10.6,5,False,False,2025-12-30 13:04:44+00:00,False
+nf-core/tools,GitFlow,2.8,247,False,False,2023-04-28 14:04:46+00:00,False
+nf-core/tools,GitFlow,2.9,249,False,False,2023-06-30 15:47:42+00:00,False
+nf-core/tools,GitFlow,2.10,145,False,False,2023-09-25 14:38:24+00:00,False
+nf-core/tools,GitFlow,2.11,433,False,False,2023-12-19 18:10:04+00:00,False
+nf-core/tools,GitFlow,2.11.1,14,False,False,2023-12-20 15:48:58+00:00,False
+nf-core/tools,GitFlow,2.12,243,False,False,2024-01-29 14:38:59+00:00,False
+nf-core/tools,GitFlow,2.12.1,44,False,False,2024-02-01 10:46:12+00:00,False
+nf-core/tools,GitFlow,2.13,178,False,False,2024-02-20 14:25:23+00:00,False
+nf-core/tools,GitFlow,2.13.1,43,False,False,2024-02-29 15:52:19+00:00,False
+nf-core/tools,GitFlow,2.14.0,270,False,False,2024-05-08 13:45:12+00:00,False
+nf-core/tools,GitFlow,2.14.1,19,False,False,2024-05-09 11:26:44+00:00,False
+nf-core/tools,GitFlow,3.0.0,737,False,False,2024-10-08 12:14:32+00:00,False
+nf-core/tools,GitFlow,3.0.1,30,False,False,2024-10-09 10:20:13+00:00,False
+nf-core/tools,GitFlow,3.0.2,42,False,False,2024-10-11 11:49:00+00:00,False
+nf-core/tools,GitFlow,3.1.0,335,False,True,2024-12-12 10:44:45+00:00,True
+nf-core/tools,GitFlow,3.1.1,63,False,False,2024-12-20 12:52:28+00:00,False
+nf-core/tools,GitFlow,3.1.2,44,False,False,2025-01-20 14:21:43+00:00,False
+nf-core/tools,GitFlow,3.2.0,33,False,False,2025-01-27 13:51:13+00:00,False
+nf-core/tools,GitFlow,3.2.1,12,False,False,2025-04-30 12:05:59+00:00,False
+nf-core/tools,GitFlow,3.3.0,559,True,False,2025-06-02 12:49:02+00:00,True
+nf-core/tools,GitFlow,3.3.1,5,False,False,2025-06-02 14:22:40+00:00,False
+nf-core/tools,GitFlow,3.3.2,125,False,False,2025-07-08 09:47:17+00:00,False
+nf-core/tools,GitFlow,3.4.0,555,False,False,2025-10-15 12:25:37+00:00,False
+nf-core/tools,GitFlow,3.4.1,13,False,False,2025-10-16 12:29:59+00:00,False
+nf-core/tools,GitFlow,3.5.0,133,True,False,2025-11-19 10:45:43+00:00,True
+nf-core/tools,GitFlow,3.5.1,9,False,False,2025-11-19 15:21:21+00:00,False
+LLNL/axom,GitFlow,0.8.0,1164,False,False,2023-07-26 17:55:07+00:00,False
+LLNL/axom,GitFlow,0.8.1,17,False,False,2023-08-17 01:30:08+00:00,False
+LLNL/axom,GitFlow,0.9.0,639,False,False,2024-03-20 20:56:04+00:00,False
+LLNL/axom,GitFlow,0.9.1,58,False,False,2024-04-04 19:27:10+00:00,False
+LLNL/axom,GitFlow,0.10.0,535,False,False,2024-09-26 20:28:59+00:00,False
+LLNL/axom,GitFlow,0.10.1,57,False,False,2024-10-22 19:11:07+00:00,False
+LLNL/axom,GitFlow,0.11.0,1233,False,False,2025-04-03 18:11:50+00:00,False
+LLNL/axom,GitFlow,0.12.0,1152,False,False,2025-10-02 20:52:56+00:00,False
+cli/cli,GitHub Flow,2.21.2,6,False,False,2023-01-03 22:10:34+00:00,False
+cli/cli,GitHub Flow,2.22.0,30,True,False,2023-01-25 16:33:53+00:00,True
+cli/cli,GitHub Flow,2.22.1,4,False,False,2023-01-27 17:28:48+00:00,False
+cli/cli,GitHub Flow,2.23.0,35,False,False,2023-02-07 23:11:38+00:00,False
+cli/cli,GitHub Flow,2.24.0,25,False,False,2023-03-08 16:17:38+00:00,False
+cli/cli,GitHub Flow,2.24.1,17,True,False,2023-03-09 00:50:12+00:00,True
+cli/cli,GitHub Flow,2.24.2,1,True,False,2023-03-09 14:26:05+00:00,True
+cli/cli,GitHub Flow,2.24.3,1,False,False,2023-03-09 15:43:31+00:00,False
+cli/cli,GitHub Flow,2.25.0,20,True,False,2023-03-20 14:58:30+00:00,True
+cli/cli,GitHub Flow,2.25.1,1,False,False,2023-03-21 11:46:50+00:00,False
+cli/cli,GitHub Flow,2.26.0,49,True,False,2023-04-04 18:32:47+00:00,True
+cli/cli,GitHub Flow,2.26.1,1,False,False,2023-04-04 22:35:57+00:00,False
+cli/cli,GitHub Flow,2.27.0,5,False,False,2023-04-07 07:41:51+00:00,False
+cli/cli,GitHub Flow,2.28.0,24,False,False,2023-04-25 13:38:13+00:00,False
+cli/cli,GitHub Flow,2.29.0,14,False,False,2023-05-10 10:38:06+00:00,False
+cli/cli,GitHub Flow,2.30.0,51,False,False,2023-05-30 15:07:20+00:00,False
+cli/cli,GitHub Flow,2.31.0,49,False,False,2023-06-20 23:45:20+00:00,False
+cli/cli,GitHub Flow,2.32.0,62,False,False,2023-07-11 19:05:41+00:00,False
+cli/cli,GitHub Flow,2.32.1,6,False,False,2023-07-24 17:50:33+00:00,False
+cli/cli,GitHub Flow,2.33.0,44,False,False,2023-08-18 14:16:06+00:00,False
+cli/cli,GitHub Flow,2.34.0,23,False,False,2023-09-06 07:46:43+00:00,False
+cli/cli,GitHub Flow,2.35.0,13,False,False,2023-09-19 08:26:52+00:00,False
+cli/cli,GitHub Flow,2.36.0,24,False,False,2023-10-03 12:53:38+00:00,False
+cli/cli,GitHub Flow,2.37.0,16,False,False,2023-10-17 09:01:51+00:00,False
+cli/cli,GitHub Flow,2.38.0,40,False,False,2023-11-01 09:34:47+00:00,False
+cli/cli,GitHub Flow,2.39.0,13,False,False,2023-11-06 14:22:32+00:00,False
+cli/cli,GitHub Flow,2.39.1,2,False,False,2023-11-14 16:27:50+00:00,False
+cli/cli,GitHub Flow,2.39.2,8,False,False,2023-11-27 17:50:31+00:00,False
+cli/cli,GitHub Flow,2.40.0,95,False,False,2023-12-07 14:41:58+00:00,False
+cli/cli,GitHub Flow,2.40.1,17,False,False,2023-12-13 14:00:04+00:00,False
+cli/cli,GitHub Flow,2.41.0,15,False,False,2024-01-08 13:59:48+00:00,False
+cli/cli,GitHub Flow,2.42.0,3,True,False,2024-01-10 13:18:25+00:00,True
+cli/cli,GitHub Flow,2.42.1,4,False,False,2024-01-15 12:05:06+00:00,False
+cli/cli,GitHub Flow,2.43.0,19,True,False,2024-01-31 14:20:12+00:00,True
+cli/cli,GitHub Flow,2.43.1,1,False,False,2024-01-31 21:04:12+00:00,False
+cli/cli,GitHub Flow,2.44.0,21,True,False,2024-02-12 10:34:15+00:00,True
+cli/cli,GitHub Flow,2.44.1,3,False,False,2024-02-16 17:12:27+00:00,False
+cli/cli,GitHub Flow,2.45.0,37,False,False,2024-03-04 17:04:13+00:00,False
+cli/cli,GitHub Flow,2.46.0,17,False,False,2024-03-20 11:58:51+00:00,False
+cli/cli,GitHub Flow,2.47.0,14,False,False,2024-04-03 16:45:08+00:00,False
+cli/cli,GitHub Flow,2.48.0,59,False,False,2024-04-17 09:45:13+00:00,False
+cli/cli,GitHub Flow,2.49.0,35,False,False,2024-04-30 13:03:11+00:00,False
+cli/cli,GitHub Flow,2.49.1,8,False,False,2024-05-08 13:44:52+00:00,False
+cli/cli,GitHub Flow,2.49.2,25,False,False,2024-05-13 17:03:55+00:00,False
+cli/cli,GitHub Flow,2.50.0,59,False,False,2024-05-29 14:43:36+00:00,False
+cli/cli,GitHub Flow,2.51.0,10,False,False,2024-06-13 12:33:06+00:00,False
+cli/cli,GitHub Flow,2.52.0,16,False,False,2024-06-24 18:08:39+00:00,False
+cli/cli,GitHub Flow,2.53.0,51,False,False,2024-07-17 18:03:29+00:00,False
+cli/cli,GitHub Flow,2.54.0,35,False,False,2024-07-31 22:19:49+00:00,False
+cli/cli,GitHub Flow,2.55.0,40,False,False,2024-08-20 11:42:17+00:00,False
+cli/cli,GitHub Flow,2.56.0,33,False,False,2024-09-09 08:17:38+00:00,False
+cli/cli,GitHub Flow,2.57.0,24,False,False,2024-09-16 13:53:44+00:00,False
+cli/cli,GitHub Flow,2.58.0,27,False,False,2024-10-01 20:18:20+00:00,False
+cli/cli,GitHub Flow,2.59.0,95,False,False,2024-10-15 23:26:13+00:00,False
+cli/cli,GitHub Flow,2.60.0,90,True,False,2024-10-24 16:47:44+00:00,True
+cli/cli,GitHub Flow,2.60.1,1,False,False,2024-10-25 16:21:52+00:00,False
+cli/cli,GitHub Flow,2.61.0,73,False,False,2024-11-06 23:35:12+00:00,False
+cli/cli,GitHub Flow,2.62.0,26,False,False,2024-11-14 15:44:45+00:00,False
+cli/cli,GitHub Flow,2.63.0,59,True,False,2024-11-27 20:57:08+00:00,True
+cli/cli,GitHub Flow,2.63.1,10,True,False,2024-12-03 23:12:05+00:00,True
+cli/cli,GitHub Flow,2.63.2,4,False,False,2024-12-05 17:22:24+00:00,False
+cli/cli,GitHub Flow,2.64.0,109,False,False,2024-12-18 16:21:34+00:00,False
+cli/cli,GitHub Flow,2.65.0,48,False,False,2025-01-06 19:38:49+00:00,False
+cli/cli,GitHub Flow,2.66.0,213,True,False,2025-01-30 18:14:09+00:00,True
+cli/cli,GitHub Flow,2.66.1,6,False,False,2025-01-31 23:07:49+00:00,False
+cli/cli,GitHub Flow,2.67.0,82,False,False,2025-02-11 14:31:07+00:00,False
+cli/cli,GitHub Flow,2.68.0,75,True,False,2025-03-05 19:44:33+00:00,True
+cli/cli,GitHub Flow,2.68.1,1,False,False,2025-03-06 11:01:40+00:00,False
+cli/cli,GitHub Flow,2.69.0,20,False,False,2025-03-19 12:24:42+00:00,False
+cli/cli,GitHub Flow,2.70.0,116,False,False,2025-04-11 14:16:39+00:00,False
+cli/cli,GitHub Flow,2.71.0,90,True,False,2025-04-23 13:40:10+00:00,True
+cli/cli,GitHub Flow,2.71.1,1,True,False,2025-04-24 13:27:27+00:00,True
+cli/cli,GitHub Flow,2.71.2,1,False,False,2025-04-24 16:41:14+00:00,False
+cli/cli,GitHub Flow,2.72.0,16,False,False,2025-04-30 19:40:27+00:00,False
+cli/cli,GitHub Flow,2.73.0,97,False,False,2025-05-19 18:34:39+00:00,False
+cli/cli,GitHub Flow,2.74.0,45,False,False,2025-05-29 20:49:12+00:00,False
+cli/cli,GitHub Flow,2.74.1,3,False,False,2025-06-10 13:09:10+00:00,False
+cli/cli,GitHub Flow,2.74.2,28,False,False,2025-06-17 15:03:43+00:00,False
+cli/cli,GitHub Flow,2.75.0,104,False,True,2025-07-09 14:16:18+00:00,True
+cli/cli,GitHub Flow,2.75.1,21,False,False,2025-07-14 21:34:58+00:00,False
+cli/cli,GitHub Flow,2.76.0,22,False,False,2025-07-17 18:20:10+00:00,False
+cli/cli,GitHub Flow,2.76.1,28,False,False,2025-07-23 18:21:27+00:00,False
+cli/cli,GitHub Flow,2.76.2,4,False,False,2025-07-30 21:05:27+00:00,False
+cli/cli,GitHub Flow,2.77.0,52,False,False,2025-08-21 17:45:56+00:00,False
+cli/cli,GitHub Flow,2.78.0,1,False,False,2025-08-21 18:45:12+00:00,False
+cli/cli,GitHub Flow,2.79.0,54,False,False,2025-09-08 19:32:22+00:00,False
+cli/cli,GitHub Flow,2.80.0,213,False,False,2025-09-23 16:40:48+00:00,False
+cli/cli,GitHub Flow,2.81.0,34,False,False,2025-09-30 10:18:57+00:00,False
+cli/cli,GitHub Flow,2.82.0,23,True,False,2025-10-15 13:51:07+00:00,True
+cli/cli,GitHub Flow,2.82.1,8,False,False,2025-10-22 01:21:08+00:00,False
+cli/cli,GitHub Flow,2.83.0,78,False,False,2025-11-04 17:46:40+00:00,False
+cli/cli,GitHub Flow,2.83.1,7,False,False,2025-11-13 12:07:43+00:00,False
+cli/cli,GitHub Flow,2.83.2,37,False,False,2025-12-10 14:58:48+00:00,False
+Homebrew/brew,GitHub Flow,3.6.18,49,False,False,2023-01-07 15:35:18+00:00,False
+Homebrew/brew,GitHub Flow,3.6.19,35,False,True,2023-01-13 21:15:31+00:00,True
+Homebrew/brew,GitHub Flow,3.6.20,21,False,False,2023-01-19 09:58:03+00:00,False
+Homebrew/brew,GitHub Flow,3.6.21,213,False,True,2023-02-07 18:11:26+00:00,True
+Homebrew/brew,GitHub Flow,4.0.0,97,True,False,2023-02-16 02:52:40+00:00,True
+Homebrew/brew,GitHub Flow,4.0.1,3,False,False,2023-02-16 12:52:25+00:00,False
+Homebrew/brew,GitHub Flow,4.0.2,54,True,True,2023-02-20 10:21:43+00:00,True
+Homebrew/brew,GitHub Flow,4.0.3,4,False,False,2023-02-20 17:38:55+00:00,False
+Homebrew/brew,GitHub Flow,4.0.4,101,False,True,2023-02-27 12:45:49+00:00,True
+Homebrew/brew,GitHub Flow,4.0.5,148,False,False,2023-03-05 16:11:33+00:00,False
+Homebrew/brew,GitHub Flow,4.0.6,123,False,False,2023-03-10 09:01:41+00:00,False
+Homebrew/brew,GitHub Flow,4.0.7,125,True,False,2023-03-19 22:53:06+00:00,True
+Homebrew/brew,GitHub Flow,4.0.8,7,True,False,2023-03-20 15:54:17+00:00,True
+Homebrew/brew,GitHub Flow,4.0.9,1,False,False,2023-03-20 15:55:23+00:00,False
+Homebrew/brew,GitHub Flow,4.0.10,79,False,False,2023-03-27 13:54:46+00:00,False
+Homebrew/brew,GitHub Flow,4.0.11,79,False,True,2023-03-31 17:37:47+00:00,True
+Homebrew/brew,GitHub Flow,4.0.12,96,False,True,2023-04-10 11:56:50+00:00,True
+Homebrew/brew,GitHub Flow,4.0.13,85,False,False,2023-04-12 18:29:34+00:00,False
+Homebrew/brew,GitHub Flow,4.0.14,27,False,False,2023-04-16 13:20:00+00:00,False
+Homebrew/brew,GitHub Flow,4.0.15,82,False,False,2023-04-24 08:24:05+00:00,False
+Homebrew/brew,GitHub Flow,4.0.16,92,False,False,2023-04-30 18:25:00+00:00,False
+Homebrew/brew,GitHub Flow,4.0.17,40,False,False,2023-05-08 07:36:30+00:00,False
+Homebrew/brew,GitHub Flow,4.0.18,59,False,False,2023-05-13 02:10:01+00:00,False
+Homebrew/brew,GitHub Flow,4.0.19,72,False,False,2023-05-22 07:21:09+00:00,False
+Homebrew/brew,GitHub Flow,4.0.20,26,False,False,2023-05-30 07:39:10+00:00,False
+Homebrew/brew,GitHub Flow,4.0.21,35,False,False,2023-06-06 01:02:17+00:00,False
+Homebrew/brew,GitHub Flow,4.0.22,13,True,False,2023-06-12 12:03:13+00:00,True
+Homebrew/brew,GitHub Flow,4.0.23,9,False,False,2023-06-16 10:16:50+00:00,False
+Homebrew/brew,GitHub Flow,4.0.24,13,False,False,2023-06-19 12:37:34+00:00,False
+Homebrew/brew,GitHub Flow,4.0.25,27,True,False,2023-06-26 12:03:06+00:00,True
+Homebrew/brew,GitHub Flow,4.0.26,9,False,False,2023-06-27 14:34:00+00:00,False
+Homebrew/brew,GitHub Flow,4.0.27,57,True,False,2023-07-05 00:57:43+00:00,True
+Homebrew/brew,GitHub Flow,4.0.28,6,False,False,2023-07-06 14:06:53+00:00,False
+Homebrew/brew,GitHub Flow,4.0.29,3,False,False,2023-07-18 09:06:05+00:00,False
+Homebrew/brew,GitHub Flow,4.1.0,80,False,False,2023-07-19 21:54:10+00:00,False
+Homebrew/brew,GitHub Flow,4.1.1,27,False,False,2023-07-24 07:40:46+00:00,False
+Homebrew/brew,GitHub Flow,4.1.2,34,False,False,2023-07-27 03:49:20+00:00,False
+Homebrew/brew,GitHub Flow,4.1.3,20,False,False,2023-07-31 14:10:00+00:00,False
+Homebrew/brew,GitHub Flow,4.1.4,39,False,False,2023-08-07 03:39:46+00:00,False
+Homebrew/brew,GitHub Flow,4.1.5,24,False,False,2023-08-14 06:43:48+00:00,False
+Homebrew/brew,GitHub Flow,4.1.6,32,False,False,2023-08-18 11:42:42+00:00,False
+Homebrew/brew,GitHub Flow,4.1.7,19,False,False,2023-08-27 20:04:16+00:00,False
+Homebrew/brew,GitHub Flow,4.1.8,40,True,False,2023-09-04 12:14:00+00:00,True
+Homebrew/brew,GitHub Flow,4.1.9,1,False,False,2023-09-05 16:47:00+00:00,False
+Homebrew/brew,GitHub Flow,4.1.10,31,False,False,2023-09-07 02:09:59+00:00,False
+Homebrew/brew,GitHub Flow,4.1.11,21,False,False,2023-09-11 14:41:33+00:00,False
+Homebrew/brew,GitHub Flow,4.1.12,24,False,False,2023-09-17 01:39:21+00:00,False
+Homebrew/brew,GitHub Flow,4.1.13,5,False,False,2023-09-25 12:04:07+00:00,False
+Homebrew/brew,GitHub Flow,4.1.14,57,False,False,2023-10-01 17:58:57+00:00,False
+Homebrew/brew,GitHub Flow,4.1.15,37,False,False,2023-10-09 12:13:59+00:00,False
+Homebrew/brew,GitHub Flow,4.1.16,23,False,False,2023-10-14 16:58:27+00:00,False
+Homebrew/brew,GitHub Flow,4.1.17,16,False,False,2023-10-22 09:34:28+00:00,False
+Homebrew/brew,GitHub Flow,4.1.18,25,False,False,2023-10-29 06:25:32+00:00,False
+Homebrew/brew,GitHub Flow,4.1.19,33,False,False,2023-11-06 06:35:24+00:00,False
+Homebrew/brew,GitHub Flow,4.1.20,26,False,False,2023-11-11 18:15:47+00:00,False
+Homebrew/brew,GitHub Flow,4.1.21,33,False,False,2023-11-19 17:05:07+00:00,False
+Homebrew/brew,GitHub Flow,4.1.22,29,False,False,2023-11-25 22:36:57+00:00,False
+Homebrew/brew,GitHub Flow,4.1.23,61,True,False,2023-12-04 19:40:18+00:00,True
+Homebrew/brew,GitHub Flow,4.1.24,6,True,False,2023-12-06 00:47:03+00:00,True
+Homebrew/brew,GitHub Flow,4.1.25,6,False,False,2023-12-07 22:02:21+00:00,False
+Homebrew/brew,GitHub Flow,4.2.0,66,False,False,2023-12-18 16:58:27+00:00,False
+Homebrew/brew,GitHub Flow,4.2.1,41,False,False,2023-12-24 19:08:18+00:00,False
+Homebrew/brew,GitHub Flow,4.2.2,29,False,False,2024-01-01 17:37:37+00:00,False
+Homebrew/brew,GitHub Flow,4.2.3,17,False,False,2024-01-08 00:04:51+00:00,False
+Homebrew/brew,GitHub Flow,4.2.4,52,False,False,2024-01-15 13:49:36+00:00,False
+Homebrew/brew,GitHub Flow,4.2.5,54,False,False,2024-01-22 02:18:41+00:00,False
+Homebrew/brew,GitHub Flow,4.2.6,75,False,False,2024-01-28 16:06:34+00:00,False
+Homebrew/brew,GitHub Flow,4.2.7,92,False,False,2024-02-05 12:17:33+00:00,False
+Homebrew/brew,GitHub Flow,4.2.8,129,False,False,2024-02-12 15:42:26+00:00,False
+Homebrew/brew,GitHub Flow,4.2.9,119,False,True,2024-02-19 07:47:30+00:00,True
+Homebrew/brew,GitHub Flow,4.2.10,80,False,False,2024-02-25 18:23:34+00:00,False
+Homebrew/brew,GitHub Flow,4.2.11,80,False,False,2024-03-04 09:39:18+00:00,False
+Homebrew/brew,GitHub Flow,4.2.12,63,False,False,2024-03-11 15:57:48+00:00,False
+Homebrew/brew,GitHub Flow,4.2.13,46,True,False,2024-03-16 15:11:48+00:00,True
+Homebrew/brew,GitHub Flow,4.2.14,3,False,False,2024-03-19 21:39:54+00:00,False
+Homebrew/brew,GitHub Flow,4.2.15,108,False,False,2024-03-24 19:14:06+00:00,False
+Homebrew/brew,GitHub Flow,4.2.16,98,False,False,2024-04-01 15:32:48+00:00,False
+Homebrew/brew,GitHub Flow,4.2.17,78,False,False,2024-04-06 22:56:18+00:00,False
+Homebrew/brew,GitHub Flow,4.2.18,75,False,False,2024-04-14 20:27:54+00:00,False
+Homebrew/brew,GitHub Flow,4.2.19,69,False,True,2024-04-21 21:50:58+00:00,True
+Homebrew/brew,GitHub Flow,4.2.20,98,False,False,2024-04-29 03:05:42+00:00,False
+Homebrew/brew,GitHub Flow,4.2.21,72,False,False,2024-05-06 07:46:28+00:00,False
+Homebrew/brew,GitHub Flow,4.3.0,80,False,False,2024-05-14 03:59:26+00:00,False
+Homebrew/brew,GitHub Flow,4.3.1,57,False,False,2024-05-20 08:53:41+00:00,False
+Homebrew/brew,GitHub Flow,4.3.2,48,False,False,2024-05-27 01:24:25+00:00,False
+Homebrew/brew,GitHub Flow,4.3.3,44,False,False,2024-06-02 21:56:17+00:00,False
+Homebrew/brew,GitHub Flow,4.3.4,54,False,True,2024-06-09 02:34:14+00:00,True
+Homebrew/brew,GitHub Flow,4.3.5,13,False,False,2024-06-11 03:19:14+00:00,False
+Homebrew/brew,GitHub Flow,4.3.6,80,False,False,2024-06-16 16:01:43+00:00,False
+Homebrew/brew,GitHub Flow,4.3.7,48,False,False,2024-06-24 08:11:09+00:00,False
+Homebrew/brew,GitHub Flow,4.3.8,40,False,False,2024-07-01 06:28:17+00:00,False
+Homebrew/brew,GitHub Flow,4.3.9,70,False,False,2024-07-08 01:12:43+00:00,False
+Homebrew/brew,GitHub Flow,4.3.10,5,False,False,2024-07-18 17:26:31+00:00,False
+Homebrew/brew,GitHub Flow,4.3.11,305,True,False,2024-07-29 08:52:45+00:00,True
+Homebrew/brew,GitHub Flow,4.3.12,9,False,False,2024-07-30 06:25:46+00:00,False
+Homebrew/brew,GitHub Flow,4.3.13,65,False,False,2024-08-05 07:52:07+00:00,False
+Homebrew/brew,GitHub Flow,4.3.14,29,False,False,2024-08-07 19:27:52+00:00,False
+Homebrew/brew,GitHub Flow,4.3.15,31,False,False,2024-08-12 07:56:14+00:00,False
+Homebrew/brew,GitHub Flow,4.3.16,83,False,False,2024-08-16 11:54:46+00:00,False
+Homebrew/brew,GitHub Flow,4.3.17,22,False,False,2024-08-19 08:36:15+00:00,False
+Homebrew/brew,GitHub Flow,4.3.18,96,False,False,2024-08-26 08:35:52+00:00,False
+Homebrew/brew,GitHub Flow,4.3.19,68,False,True,2024-09-02 09:13:29+00:00,True
+Homebrew/brew,GitHub Flow,4.3.20,77,False,False,2024-09-09 04:20:35+00:00,False
+Homebrew/brew,GitHub Flow,4.3.21,62,False,False,2024-09-12 08:40:12+00:00,False
+Homebrew/brew,GitHub Flow,4.3.22,20,True,False,2024-09-16 16:49:45+00:00,True
+Homebrew/brew,GitHub Flow,4.3.23,2,False,False,2024-09-17 02:46:39+00:00,False
+Homebrew/brew,GitHub Flow,4.3.24,35,False,False,2024-09-22 14:43:43+00:00,False
+Homebrew/brew,GitHub Flow,4.4.0,107,False,False,2024-10-01 12:05:36+00:00,False
+Homebrew/brew,GitHub Flow,4.4.1,90,False,False,2024-10-14 06:48:21+00:00,False
+Homebrew/brew,GitHub Flow,4.4.2,41,False,False,2024-10-20 23:56:28+00:00,False
+Homebrew/brew,GitHub Flow,4.4.3,44,False,False,2024-10-27 16:34:49+00:00,False
+Homebrew/brew,GitHub Flow,4.4.4,57,False,False,2024-11-04 09:42:47+00:00,False
+Homebrew/brew,GitHub Flow,4.4.5,54,False,False,2024-11-11 11:15:44+00:00,False
+Homebrew/brew,GitHub Flow,4.4.6,36,False,False,2024-11-17 10:50:10+00:00,False
+Homebrew/brew,GitHub Flow,4.4.7,40,True,False,2024-11-25 08:55:08+00:00,True
+Homebrew/brew,GitHub Flow,4.4.8,5,False,False,2024-11-25 17:49:32+00:00,False
+Homebrew/brew,GitHub Flow,4.4.9,32,False,False,2024-12-02 20:44:07+00:00,False
+Homebrew/brew,GitHub Flow,4.4.10,46,False,False,2024-12-05 19:36:50+00:00,False
+Homebrew/brew,GitHub Flow,4.4.11,22,False,False,2024-12-09 09:11:29+00:00,False
+Homebrew/brew,GitHub Flow,4.4.12,43,False,False,2024-12-15 15:47:40+00:00,False
+Homebrew/brew,GitHub Flow,4.4.13,45,False,False,2024-12-23 01:00:49+00:00,False
+Homebrew/brew,GitHub Flow,4.4.14,37,False,False,2024-12-30 13:07:02+00:00,False
+Homebrew/brew,GitHub Flow,4.4.15,26,False,False,2025-01-05 02:11:24+00:00,False
+Homebrew/brew,GitHub Flow,4.4.16,63,False,False,2025-01-13 11:32:31+00:00,False
+Homebrew/brew,GitHub Flow,4.4.17,53,False,False,2025-01-19 20:50:33+00:00,False
+Homebrew/brew,GitHub Flow,4.4.18,44,True,False,2025-01-27 14:32:23+00:00,True
+Homebrew/brew,GitHub Flow,4.4.19,1,False,False,2025-01-27 15:36:06+00:00,False
+Homebrew/brew,GitHub Flow,4.4.20,58,False,False,2025-02-03 16:17:24+00:00,False
+Homebrew/brew,GitHub Flow,4.4.21,115,False,True,2025-02-17 05:23:07+00:00,True
+Homebrew/brew,GitHub Flow,4.4.22,70,False,False,2025-02-24 09:02:02+00:00,False
+Homebrew/brew,GitHub Flow,4.4.23,63,False,False,2025-03-02 19:32:54+00:00,False
+Homebrew/brew,GitHub Flow,4.4.24,54,False,False,2025-03-10 08:55:50+00:00,False
+Homebrew/brew,GitHub Flow,4.4.25,199,False,False,2025-03-20 07:55:34+00:00,False
+Homebrew/brew,GitHub Flow,4.4.26,20,False,False,2025-03-24 02:42:00+00:00,False
+Homebrew/brew,GitHub Flow,4.4.27,94,False,False,2025-03-31 08:55:01+00:00,False
+Homebrew/brew,GitHub Flow,4.4.28,75,True,True,2025-04-04 15:32:31+00:00,True
+Homebrew/brew,GitHub Flow,4.4.29,10,False,False,2025-04-07 16:48:00+00:00,False
+Homebrew/brew,GitHub Flow,4.4.30,56,True,False,2025-04-14 01:34:41+00:00,True
+Homebrew/brew,GitHub Flow,4.4.31,10,False,False,2025-04-14 22:41:20+00:00,False
+Homebrew/brew,GitHub Flow,4.4.32,35,False,False,2025-04-22 15:18:47+00:00,False
+Homebrew/brew,GitHub Flow,4.5.0,64,False,False,2025-04-29 07:33:55+00:00,False
+Homebrew/brew,GitHub Flow,4.5.1,69,False,False,2025-05-06 03:59:42+00:00,False
+Homebrew/brew,GitHub Flow,4.5.2,26,False,False,2025-05-09 12:53:12+00:00,False
+Homebrew/brew,GitHub Flow,4.5.3,111,False,False,2025-05-25 04:55:46+00:00,False
+Homebrew/brew,GitHub Flow,4.5.4,23,False,False,2025-05-31 02:23:19+00:00,False
+Homebrew/brew,GitHub Flow,4.5.5,21,True,False,2025-06-06 16:45:40+00:00,True
+Homebrew/brew,GitHub Flow,4.5.6,5,False,False,2025-06-09 23:22:53+00:00,False
+Homebrew/brew,GitHub Flow,4.5.7,40,False,False,2025-06-14 07:54:50+00:00,False
+Homebrew/brew,GitHub Flow,4.5.8,51,False,True,2025-06-23 13:04:48+00:00,True
+Homebrew/brew,GitHub Flow,4.5.9,105,False,False,2025-07-07 17:52:52+00:00,False
+Homebrew/brew,GitHub Flow,4.5.10,20,False,False,2025-07-13 14:51:13+00:00,False
+Homebrew/brew,GitHub Flow,4.5.11,47,True,False,2025-07-21 08:24:09+00:00,True
+Homebrew/brew,GitHub Flow,4.5.12,6,False,False,2025-07-23 21:48:59+00:00,False
+Homebrew/brew,GitHub Flow,4.5.13,17,False,False,2025-07-25 16:37:43+00:00,False
+Homebrew/brew,GitHub Flow,4.6.0,54,False,False,2025-08-05 01:03:41+00:00,False
+Homebrew/brew,GitHub Flow,4.6.1,35,True,False,2025-08-11 12:28:33+00:00,True
+Homebrew/brew,GitHub Flow,4.6.2,7,True,False,2025-08-11 17:01:40+00:00,True
+Homebrew/brew,GitHub Flow,4.6.3,2,False,False,2025-08-11 23:20:49+00:00,False
+Homebrew/brew,GitHub Flow,4.6.4,71,False,False,2025-08-17 11:59:27+00:00,False
+Homebrew/brew,GitHub Flow,4.6.5,70,True,True,2025-08-22 10:38:57+00:00,True
+Homebrew/brew,GitHub Flow,4.6.6,7,False,False,2025-08-22 12:47:27+00:00,False
+Homebrew/brew,GitHub Flow,4.6.7,17,False,False,2025-08-24 18:23:35+00:00,False
+Homebrew/brew,GitHub Flow,4.6.8,59,True,False,2025-09-02 08:50:23+00:00,True
+Homebrew/brew,GitHub Flow,4.6.9,9,False,False,2025-09-03 21:26:12+00:00,False
+Homebrew/brew,GitHub Flow,4.6.10,13,False,False,2025-09-07 20:49:32+00:00,False
+Homebrew/brew,GitHub Flow,4.6.11,48,False,False,2025-09-14 19:55:06+00:00,False
+Homebrew/brew,GitHub Flow,4.6.12,67,True,False,2025-09-22 12:10:57+00:00,True
+Homebrew/brew,GitHub Flow,4.6.13,7,True,False,2025-09-22 16:04:06+00:00,True
+Homebrew/brew,GitHub Flow,4.6.14,9,True,False,2025-09-26 15:01:50+00:00,True
+Homebrew/brew,GitHub Flow,4.6.15,6,False,False,2025-09-28 08:41:20+00:00,False
+Homebrew/brew,GitHub Flow,4.6.16,32,False,False,2025-10-04 00:25:32+00:00,False
+Homebrew/brew,GitHub Flow,4.6.17,66,False,False,2025-10-13 13:24:19+00:00,False
+Homebrew/brew,GitHub Flow,4.6.18,39,False,False,2025-10-20 05:17:32+00:00,False
+Homebrew/brew,GitHub Flow,4.6.19,32,False,False,2025-10-27 07:57:01+00:00,False
+Homebrew/brew,GitHub Flow,4.6.20,25,False,False,2025-11-01 11:08:37+00:00,False
+Homebrew/brew,GitHub Flow,5.0.0,86,True,False,2025-11-12 08:40:22+00:00,True
+Homebrew/brew,GitHub Flow,5.0.1,8,False,False,2025-11-12 17:09:06+00:00,False
+Homebrew/brew,GitHub Flow,5.0.2,49,False,False,2025-11-16 17:42:06+00:00,False
+Homebrew/brew,GitHub Flow,5.0.3,47,False,False,2025-11-20 11:34:38+00:00,False
+Homebrew/brew,GitHub Flow,5.0.4,45,False,False,2025-12-01 09:48:58+00:00,False
+Homebrew/brew,GitHub Flow,5.0.5,37,False,False,2025-12-07 20:36:08+00:00,False
+Homebrew/brew,GitHub Flow,5.0.6,74,False,False,2025-12-16 08:47:42+00:00,False
+Homebrew/brew,GitHub Flow,5.0.7,43,False,False,2025-12-19 17:19:05+00:00,False
+Homebrew/brew,GitHub Flow,5.0.8,68,False,False,2025-12-29 08:41:18+00:00,False
+sympy/sympy,GitHub Flow,1.12,1606,False,False,2023-05-10 18:01:35+00:00,False
+sympy/sympy,GitHub Flow,1.12.1,75,False,False,2024-05-29 16:43:15+00:00,False
+sympy/sympy,GitHub Flow,1.13.0,3788,False,False,2024-07-08 15:11:37+00:00,False
+sympy/sympy,GitHub Flow,1.13.1,113,False,False,2024-07-19 07:36:52+00:00,False
+sympy/sympy,GitHub Flow,1.13.2,187,False,False,2024-08-11 14:03:21+00:00,False
+sympy/sympy,GitHub Flow,1.13.3,269,False,False,2024-09-17 18:02:53+00:00,False
+sympy/sympy,GitHub Flow,1.14.0,829,False,False,2025-04-27 11:39:14+00:00,False
+sharkdp/bat,GitHub Flow,0.23.0,115,False,False,2023-03-25 09:31:31+00:00,False
+sharkdp/bat,GitHub Flow,0.24.0,107,False,False,2023-10-11 17:14:12+00:00,False
+sharkdp/bat,GitHub Flow,0.25.0,386,False,False,2025-01-07 19:07:05+00:00,False
+sharkdp/bat,GitHub Flow,0.26.0,231,False,False,2025-10-19 18:20:43+00:00,False
+sharkdp/bat,GitHub Flow,0.26.1,50,False,False,2025-12-02 20:44:14+00:00,False
+microsoft/vscode,TBD benzeri,1.74.3,3,False,False,2023-01-09 16:16:14+00:00,False
+microsoft/vscode,TBD benzeri,1.75.0,1533,False,True,2023-02-01 13:32:54+00:00,True
+microsoft/vscode,TBD benzeri,1.75.1,12,False,False,2023-02-08 21:05:19+00:00,False
+microsoft/vscode,TBD benzeri,1.76.0,634,False,True,2023-02-28 11:07:20+00:00,True
+microsoft/vscode,TBD benzeri,1.76.1,10,True,False,2023-03-08 16:01:24+00:00,True
+microsoft/vscode,TBD benzeri,1.76.2,3,False,False,2023-03-14 17:20:47+00:00,False
+microsoft/vscode,TBD benzeri,1.77.0,1062,True,True,2023-03-30 17:48:59+00:00,True
+microsoft/vscode,TBD benzeri,1.77.1,4,True,False,2023-04-04 22:49:54+00:00,True
+microsoft/vscode,TBD benzeri,1.77.2,5,True,False,2023-04-11 17:09:09+00:00,True
+microsoft/vscode,TBD benzeri,1.77.3,4,False,False,2023-04-12 17:20:33+00:00,False
+microsoft/vscode,TBD benzeri,1.78.0,1173,True,True,2023-05-03 19:37:04+00:00,True
+microsoft/vscode,TBD benzeri,1.78.1,2,False,False,2023-05-04 09:13:35+00:00,False
+microsoft/vscode,TBD benzeri,1.78.2,11,False,False,2023-05-10 14:00:06+00:00,False
+microsoft/vscode,TBD benzeri,1.79.0,1077,True,False,2023-06-07 13:23:47+00:00,True
+microsoft/vscode,TBD benzeri,1.79.1,1,True,False,2023-06-12 15:48:17+00:00,True
+microsoft/vscode,TBD benzeri,1.79.2,8,False,True,2023-06-14 08:28:08+00:00,True
+microsoft/vscode,TBD benzeri,1.80.0,1011,False,False,2023-07-04 10:23:33+00:00,False
+microsoft/vscode,TBD benzeri,1.80.1,10,False,False,2023-07-12 16:45:52+00:00,False
+microsoft/vscode,TBD benzeri,1.80.2,5,False,False,2023-07-27 19:26:03+00:00,False
+microsoft/vscode,TBD benzeri,1.81.0,807,False,False,2023-08-02 11:59:07+00:00,False
+microsoft/vscode,TBD benzeri,1.81.1,4,False,False,2023-08-09 21:15:31+00:00,False
+microsoft/vscode,TBD benzeri,1.82.0,1034,True,False,2023-09-06 21:00:17+00:00,True
+microsoft/vscode,TBD benzeri,1.82.1,2,True,False,2023-09-08 07:56:06+00:00,True
+microsoft/vscode,TBD benzeri,1.82.2,6,False,False,2023-09-14 05:02:21+00:00,False
+microsoft/vscode,TBD benzeri,1.82.3,2,False,False,2023-10-02 10:12:19+00:00,False
+microsoft/vscode,TBD benzeri,1.83.0,931,False,False,2023-10-03 13:06:11+00:00,False
+microsoft/vscode,TBD benzeri,1.83.1,12,False,False,2023-10-10 23:05:55+00:00,False
+microsoft/vscode,TBD benzeri,1.84.0,860,True,False,2023-11-01 09:39:20+00:00,True
+microsoft/vscode,TBD benzeri,1.84.1,5,True,False,2023-11-06 11:52:58+00:00,True
+microsoft/vscode,TBD benzeri,1.84.2,4,False,False,2023-11-09 10:14:15+00:00,False
+microsoft/vscode,TBD benzeri,1.85.0,1142,True,False,2023-12-06 10:36:56+00:00,True
+microsoft/vscode,TBD benzeri,1.85.1,8,False,False,2023-12-13 09:08:58+00:00,False
+microsoft/vscode,TBD benzeri,1.85.2,1,False,False,2024-01-17 20:15:12+00:00,False
+microsoft/vscode,TBD benzeri,1.86.0,1245,True,False,2024-01-31 22:36:21+00:00,True
+microsoft/vscode,TBD benzeri,1.86.1,10,True,False,2024-02-07 08:28:46+00:00,True
+microsoft/vscode,TBD benzeri,1.86.2,5,False,False,2024-02-13 17:10:22+00:00,False
+microsoft/vscode,TBD benzeri,1.87.0,801,True,False,2024-02-27 22:50:23+00:00,True
+microsoft/vscode,TBD benzeri,1.87.1,4,True,False,2024-03-05 15:59:58+00:00,True
+microsoft/vscode,TBD benzeri,1.87.2,3,False,False,2024-03-08 14:18:51+00:00,False
+microsoft/vscode,TBD benzeri,1.88.0,1163,False,True,2024-04-03 11:03:33+00:00,True
+microsoft/vscode,TBD benzeri,1.88.1,9,False,False,2024-04-10 16:31:46+00:00,False
+microsoft/vscode,TBD benzeri,1.89.0,801,True,False,2024-05-04 15:25:08+00:00,True
+microsoft/vscode,TBD benzeri,1.89.1,3,False,False,2024-05-06 15:42:24+00:00,False
+microsoft/vscode,TBD benzeri,1.90.0,733,False,False,2024-06-05 21:09:24+00:00,False
+microsoft/vscode,TBD benzeri,1.90.1,11,True,False,2024-06-11 20:10:12+00:00,True
+microsoft/vscode,TBD benzeri,1.90.2,4,False,False,2024-06-18 20:06:05+00:00,False
+microsoft/vscode,TBD benzeri,1.91.0,578,False,False,2024-07-01 13:21:17+00:00,False
+microsoft/vscode,TBD benzeri,1.91.1,8,False,False,2024-07-09 12:51:23+00:00,False
+microsoft/vscode,TBD benzeri,1.92.0,616,True,True,2024-07-31 20:26:36+00:00,True
+microsoft/vscode,TBD benzeri,1.92.1,8,True,False,2024-08-07 20:11:03+00:00,True
+microsoft/vscode,TBD benzeri,1.92.2,2,False,False,2024-08-14 17:23:32+00:00,False
+microsoft/vscode,TBD benzeri,1.93.0,820,False,False,2024-09-04 12:53:09+00:00,False
+microsoft/vscode,TBD benzeri,1.93.1,3,False,False,2024-09-11 17:13:36+00:00,False
+microsoft/vscode,TBD benzeri,1.94.0,1036,True,False,2024-10-02 12:59:59+00:00,True
+microsoft/vscode,TBD benzeri,1.94.1,2,True,False,2024-10-08 17:25:57+00:00,True
+microsoft/vscode,TBD benzeri,1.94.2,9,False,False,2024-10-09 09:20:17+00:00,False
+microsoft/vscode,TBD benzeri,1.95.0,798,True,False,2024-10-28 16:08:10+00:00,True
+microsoft/vscode,TBD benzeri,1.95.1,6,False,False,2024-10-31 05:10:14+00:00,False
+microsoft/vscode,TBD benzeri,1.95.2,7,True,False,2024-11-07 11:01:40+00:00,True
+microsoft/vscode,TBD benzeri,1.95.3,6,False,False,2024-11-13 14:45:08+00:00,False
+microsoft/vscode,TBD benzeri,1.96.0,1298,False,False,2024-12-10 22:22:47+00:00,False
+microsoft/vscode,TBD benzeri,1.96.1,14,True,False,2024-12-17 17:46:06+00:00,True
+microsoft/vscode,TBD benzeri,1.96.2,2,False,False,2024-12-19 10:13:25+00:00,False
+microsoft/vscode,TBD benzeri,1.96.3,7,True,False,2025-01-09 15:35:11+00:00,True
+microsoft/vscode,TBD benzeri,1.96.4,2,False,False,2025-01-16 00:03:51+00:00,False
+microsoft/vscode,TBD benzeri,1.97.0,1189,True,True,2025-02-04 18:19:16+00:00,True
+microsoft/vscode,TBD benzeri,1.97.1,3,True,False,2025-02-10 13:07:56+00:00,True
+microsoft/vscode,TBD benzeri,1.97.2,8,False,False,2025-02-12 14:18:30+00:00,False
+microsoft/vscode,TBD benzeri,1.98.0,1155,True,False,2025-03-04 18:57:48+00:00,True
+microsoft/vscode,TBD benzeri,1.98.1,2,True,False,2025-03-10 15:26:31+00:00,True
+microsoft/vscode,TBD benzeri,1.98.2,5,False,False,2025-03-12 13:24:52+00:00,False
+microsoft/vscode,TBD benzeri,1.99.0,1103,True,False,2025-04-02 21:04:16+00:00,True
+microsoft/vscode,TBD benzeri,1.99.1,3,False,False,2025-04-04 15:54:57+00:00,False
+microsoft/vscode,TBD benzeri,1.99.2,11,True,False,2025-04-09 23:39:47+00:00,True
+microsoft/vscode,TBD benzeri,1.99.3,2,False,False,2025-04-15 23:10:26+00:00,False
+microsoft/vscode,TBD benzeri,1.100.0,1227,True,True,2025-05-07 12:32:30+00:00,True
+microsoft/vscode,TBD benzeri,1.100.1,2,True,False,2025-05-13 17:20:41+00:00,True
+microsoft/vscode,TBD benzeri,1.100.2,6,False,False,2025-05-14 21:40:56+00:00,False
+microsoft/vscode,TBD benzeri,1.100.3,7,False,False,2025-06-02 13:19:26+00:00,False
+microsoft/vscode,TBD benzeri,1.101.0,946,True,False,2025-06-11 13:47:56+00:00,True
+microsoft/vscode,TBD benzeri,1.101.1,6,True,False,2025-06-18 13:24:11+00:00,True
+microsoft/vscode,TBD benzeri,1.101.2,3,False,False,2025-06-24 20:22:47+00:00,False
+microsoft/vscode,TBD benzeri,1.102.0,779,False,True,2025-07-09 22:00:36+00:00,True
+microsoft/vscode,TBD benzeri,1.102.1,11,True,False,2025-07-15 14:40:12+00:00,True
+microsoft/vscode,TBD benzeri,1.102.2,4,False,False,2025-07-21 12:58:15+00:00,False
+microsoft/vscode,TBD benzeri,1.102.3,3,False,False,2025-07-29 02:38:03+00:00,False
+microsoft/vscode,TBD benzeri,1.103.0,975,True,False,2025-08-06 20:09:28+00:00,True
+microsoft/vscode,TBD benzeri,1.103.1,0,False,False,2025-08-06 20:09:28+00:00,False
+microsoft/vscode,TBD benzeri,1.103.2,11,False,False,2025-08-20 15:13:53+00:00,False
+microsoft/vscode,TBD benzeri,1.104.0,1260,False,True,2025-09-09 22:02:15+00:00,True
+microsoft/vscode,TBD benzeri,1.104.1,7,True,False,2025-09-17 23:30:36+00:00,True
+microsoft/vscode,TBD benzeri,1.104.2,3,False,False,2025-09-23 22:00:30+00:00,False
+microsoft/vscode,TBD benzeri,1.104.3,2,False,False,2025-10-02 12:17:24+00:00,False
+microsoft/vscode,TBD benzeri,1.105.0,740,True,False,2025-10-08 13:50:39+00:00,True
+microsoft/vscode,TBD benzeri,1.105.1,3,False,False,2025-10-14 22:27:18+00:00,False
+microsoft/vscode,TBD benzeri,1.106.0,1553,True,True,2025-11-11 14:25:32+00:00,True
+microsoft/vscode,TBD benzeri,1.106.1,2,False,False,2025-11-16 10:10:37+00:00,False
+microsoft/vscode,TBD benzeri,1.106.2,19,True,False,2025-11-19 16:49:37+00:00,True
+microsoft/vscode,TBD benzeri,1.106.3,4,False,False,2025-11-25 22:06:45+00:00,False
+microsoft/vscode,TBD benzeri,1.107.0,1281,False,True,2025-12-10 06:55:14+00:00,True
+microsoft/vscode,TBD benzeri,1.107.1,24,False,False,2025-12-17 13:53:50+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,11.7,158,False,False,2023-01-06 17:26:47+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,11.8,457,False,False,2023-01-13 15:55:57+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,11.9,156,False,False,2023-01-20 15:59:54+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.0,333,False,False,2023-01-27 22:23:27+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.1,199,False,False,2023-02-03 14:10:00+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.2,142,False,False,2023-02-10 12:23:32+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.3,26,False,False,2023-02-17 14:03:50+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.4,119,True,False,2023-02-24 12:03:40+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,12.4.1,3,False,True,2023-03-02 05:28:02+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,12.5,145,False,False,2023-03-03 17:27:14+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.6,256,False,False,2023-03-10 17:01:21+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.7,142,False,False,2023-03-17 16:02:24+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.8,338,False,False,2023-03-24 12:24:37+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,12.9,327,False,False,2023-03-31 20:27:16+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.0,177,False,False,2023-04-07 19:11:22+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.1,143,False,False,2023-04-14 16:35:09+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.2,167,False,False,2023-04-21 20:03:16+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.3,246,False,False,2023-05-05 13:21:46+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.4,223,False,False,2023-05-05 14:27:41+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.5,82,False,False,2023-05-12 17:34:44+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.6,228,False,True,2023-05-19 22:17:47+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,13.7,314,False,False,2023-05-26 16:37:15+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.8,150,False,False,2023-06-02 16:34:38+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,13.9,77,False,False,2023-06-09 18:07:00+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.0,190,False,False,2023-06-16 12:17:10+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.1,219,False,False,2023-06-23 18:25:18+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.2,269,False,False,2023-07-01 02:48:06+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.3,211,False,False,2023-07-07 16:02:36+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.4,179,False,False,2023-07-14 16:47:45+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.5,113,False,False,2023-07-21 17:26:52+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.6,216,False,False,2023-07-28 14:26:41+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.7,227,True,False,2023-08-04 17:58:03+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,14.7.1,2,False,True,2023-08-08 18:40:55+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,14.8,157,False,False,2023-08-11 14:37:52+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,14.9,179,False,False,2023-08-18 16:39:08+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.0,163,False,False,2023-08-25 18:22:57+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.1,136,False,False,2023-09-01 17:13:43+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.2,130,False,False,2023-09-08 13:15:30+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.3,220,False,False,2023-09-16 00:38:04+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.4,232,False,False,2023-09-22 20:16:43+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.5,182,False,False,2023-09-29 13:41:44+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.6,225,False,False,2023-10-06 15:42:55+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.7,166,False,False,2023-10-13 16:27:10+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.8,215,False,False,2023-10-20 18:55:18+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,15.9,157,False,False,2023-10-28 22:38:11+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.0,283,False,False,2023-11-03 19:50:25+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.1,194,False,False,2023-11-10 18:50:53+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.2,130,False,False,2023-11-17 23:31:19+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.3,279,False,False,2023-11-25 09:08:53+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.4,283,False,False,2023-12-01 18:16:38+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.5,234,False,False,2023-12-08 20:52:04+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.6,157,False,False,2023-12-15 17:51:58+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.7,387,False,False,2024-01-08 05:06:42+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.8,498,False,False,2024-01-12 21:50:46+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,16.9,327,False,False,2024-01-19 17:40:15+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.0,280,False,False,2024-01-26 18:49:27+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.1,206,False,False,2024-02-02 17:24:45+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.2,170,False,False,2024-02-09 21:27:38+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.3,174,False,False,2024-02-16 15:52:40+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.4,155,False,False,2024-02-23 17:52:57+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.5,156,False,False,2024-03-01 19:29:24+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.6,219,False,False,2024-03-08 18:45:19+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.7,215,False,False,2024-03-15 02:59:08+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.8,26,False,False,2024-03-21 08:09:16+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,17.9,180,False,False,2024-03-28 09:10:14+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.0,112,False,False,2024-04-05 05:36:18+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.1,159,False,False,2024-04-12 02:02:26+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.2,139,False,False,2024-04-19 09:35:29+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.3,142,False,False,2024-04-26 08:01:10+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.4,180,True,False,2024-05-02 14:33:57+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,18.4.1,6,False,False,2024-05-08 16:09:56+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.5,104,False,False,2024-05-10 11:58:17+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.6,110,False,False,2024-05-17 07:51:58+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.7,182,False,False,2024-05-24 02:00:07+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.8,166,False,False,2024-05-31 06:55:06+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,18.9,411,False,False,2024-06-07 04:00:23+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.0,272,False,False,2024-06-14 13:07:00+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.1,141,False,False,2024-06-21 14:55:06+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.2,164,False,False,2024-06-28 12:20:04+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.3,213,False,False,2024-07-05 01:15:22+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.4,209,False,False,2024-07-12 16:31:48+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.5,250,False,False,2024-07-19 15:49:31+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.6,161,False,False,2024-07-26 10:01:47+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.7,193,True,False,2024-08-02 10:16:49+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,19.7.1,3,False,False,2024-08-06 14:02:17+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.8,141,False,False,2024-08-09 08:25:57+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,19.9,146,False,False,2024-08-16 07:42:11+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.0,201,False,False,2024-08-23 10:31:23+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.1,212,False,False,2024-08-30 16:46:01+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.2,287,False,False,2024-09-06 08:44:56+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.3,212,False,False,2024-09-13 03:40:38+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.4,171,False,False,2024-09-20 08:35:39+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.5,152,False,True,2024-09-27 09:29:27+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,20.6,207,False,False,2024-10-11 02:01:32+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.7,142,False,False,2024-10-18 07:43:46+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.8,147,False,False,2024-10-25 04:34:00+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,20.9,248,False,False,2024-11-01 08:27:58+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.0,193,False,False,2024-11-08 08:27:28+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.1,130,False,False,2024-11-15 06:46:08+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.2,359,False,False,2024-12-05 11:45:47+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.3,816,False,False,2025-01-10 02:27:07+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.4,266,False,False,2025-01-27 11:08:05+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.5,494,False,False,2025-01-31 09:37:03+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.6,204,False,False,2025-02-07 08:01:13+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.7,2337,False,False,2025-02-21 04:05:26+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.8,570,False,False,2025-03-07 02:23:46+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,21.9,207,False,False,2025-03-21 11:09:11+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.0,237,False,False,2025-04-04 08:14:25+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.1,388,False,False,2025-04-18 08:46:09+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.2,243,False,False,2025-05-02 02:54:47+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.3,250,True,False,2025-05-16 03:34:16+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,22.3.1,5,False,False,2025-05-20 13:17:58+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.4,251,False,False,2025-05-30 06:21:54+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.5,247,False,False,2025-06-16 13:30:59+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.6,235,False,False,2025-07-01 07:43:34+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.7,361,False,False,2025-07-11 03:05:25+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.8,248,False,False,2025-07-25 10:20:08+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,22.9,336,True,False,2025-08-08 05:20:46+00:00,True
+woocommerce/woocommerce-ios,TBD benzeri,22.9.1,3,False,False,2025-08-12 11:21:00+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.0,280,False,False,2025-08-22 08:25:07+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.1,107,False,False,2025-09-05 02:35:22+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.2,389,False,False,2025-09-19 05:18:22+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.3,352,False,False,2025-10-03 05:29:52+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.4,261,False,False,2025-10-17 04:19:23+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.5,354,False,False,2025-10-31 03:12:06+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.6,317,False,False,2025-11-14 10:07:58+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.6.1,8,False,False,2025-11-27 15:59:36+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.7,265,False,False,2025-12-03 12:38:11+00:00,False
+woocommerce/woocommerce-ios,TBD benzeri,23.8,274,False,False,2025-12-12 04:00:06+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.29,52,False,False,2023-01-06 19:46:20+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.30,24,False,False,2023-01-20 12:12:29+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.31,50,False,False,2023-02-04 00:12:36+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.32,190,False,False,2023-02-16 14:42:26+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.32.1,6,False,False,2023-02-24 14:53:53+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.33,81,True,False,2023-03-03 20:49:19+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.33.1,4,False,False,2023-03-07 15:33:55+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.34,131,False,False,2023-03-16 12:34:32+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.35,177,False,False,2023-03-31 20:47:28+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.36,87,False,False,2023-04-13 19:22:21+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.37,156,False,False,2023-04-27 20:48:07+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.38,86,False,False,2023-05-12 22:37:19+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.39,160,False,False,2023-05-26 11:47:17+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.40,95,True,False,2023-06-08 17:07:30+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.40.1,2,False,False,2023-06-12 21:11:29+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.41,59,False,False,2023-06-23 14:43:53+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.42,17,False,False,2023-07-06 19:26:16+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.43,239,True,False,2023-07-21 13:46:12+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.43.1,6,False,False,2023-07-26 13:11:55+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.44,236,False,False,2023-08-03 18:03:36+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.45,133,False,False,2023-08-18 16:19:56+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.46,182,False,False,2023-08-30 19:17:51+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.48,139,False,False,2023-09-29 13:59:40+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.49,32,False,False,2023-10-13 11:41:49+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.50,48,False,False,2023-10-25 11:44:15+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.51,61,True,False,2023-11-10 13:50:32+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.51.1,4,False,False,2023-11-14 13:47:48+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.52,258,True,False,2023-11-24 13:44:17+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.52.1,3,False,False,2023-11-28 00:45:05+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.53,114,False,False,2023-12-07 21:08:37+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.53.1,11,False,False,2023-12-13 17:38:57+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.54,182,False,False,2024-01-05 12:32:07+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.55,78,False,False,2024-01-18 18:42:36+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.56,22,False,False,2024-01-29 13:37:14+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.57,229,False,False,2024-02-16 14:39:34+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.57.1,6,False,False,2024-02-27 23:50:27+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.58,235,False,False,2024-03-01 14:56:08+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.59,138,False,True,2024-03-14 21:00:57+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.60,160,True,False,2024-03-29 17:03:00+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.60.1,5,False,False,2024-04-02 20:05:47+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.61,154,False,False,2024-04-12 20:24:27+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.61.1,2,False,False,2024-04-25 20:16:01+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.62,86,False,False,2024-04-26 18:10:54+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.62.1,3,False,False,2024-05-06 16:01:02+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.63,154,True,False,2024-05-09 19:01:38+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.63.1,2,False,False,2024-05-14 17:09:36+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.64,348,False,False,2024-05-24 19:08:11+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.65,85,False,False,2024-06-07 14:36:25+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.66,161,False,False,2024-06-20 19:08:02+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.67,151,False,False,2024-07-05 22:49:12+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.68,74,False,False,2024-07-18 09:50:01+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.69,102,False,False,2024-08-02 10:47:34+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.70,203,False,False,2024-08-16 20:28:05+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.71,240,False,False,2024-08-30 10:01:11+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.72,201,False,False,2024-09-13 14:36:53+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.73,102,False,False,2024-09-27 15:29:27+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.74,108,True,False,2024-10-11 14:18:31+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.74.1,2,False,False,2024-10-16 08:51:41+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.75,139,False,False,2024-10-25 15:43:57+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.76,115,True,False,2024-11-11 11:15:38+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.76.1,1,False,False,2024-11-11 11:17:56+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.77,174,False,False,2024-11-27 11:57:48+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.78,115,False,False,2024-12-10 10:02:54+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.79,79,True,False,2025-01-03 15:11:20+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.79.1,3,False,False,2025-01-07 14:12:02+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.80,173,False,False,2025-01-17 16:02:29+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.81,115,False,False,2025-01-31 14:27:28+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.82,74,True,False,2025-02-14 16:56:03+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.82.1,5,True,False,2025-02-21 13:58:15+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.82.2,4,False,False,2025-02-26 16:54:13+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.83,57,False,False,2025-02-28 10:11:46+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.84,69,False,False,2025-03-14 13:56:58+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.85,154,True,False,2025-03-28 10:26:44+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.85.1,2,True,False,2025-04-01 17:54:26+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.85.2,3,False,False,2025-04-02 16:17:06+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.86,173,True,False,2025-04-11 15:12:59+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.86.1,5,True,True,2025-04-14 19:10:06+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.86.2,5,False,False,2025-04-15 21:03:28+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.87,109,False,False,2025-04-26 00:59:10+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.87.1,12,False,False,2025-04-30 17:07:37+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.88,139,False,False,2025-05-09 10:42:37+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.89,171,True,False,2025-05-23 14:30:11+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.89.1,6,False,False,2025-05-27 15:26:08+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.90,121,False,False,2025-06-06 20:40:12+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.91,86,False,False,2025-06-20 10:46:19+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.92,93,False,False,2025-07-04 11:29:53+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.93,86,False,False,2025-07-18 22:14:07+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.94,163,False,False,2025-08-01 07:33:34+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.95,168,False,False,2025-08-15 15:20:25+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.96,121,False,False,2025-08-29 23:03:54+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.97,97,False,False,2025-09-12 11:54:19+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.97.1,11,False,False,2025-09-22 16:27:20+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.98,153,False,False,2025-09-29 11:21:53+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.99,134,True,False,2025-10-10 21:07:26+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,7.99.1,3,False,False,2025-10-15 08:42:01+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.100,155,False,False,2025-10-24 11:18:46+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,7.101,91,False,False,2025-11-07 12:11:22+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,8.0,302,True,False,2025-11-21 16:40:44+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,8.0.1,5,False,False,2025-11-25 17:05:26+00:00,False
+Automattic/pocket-casts-ios,TBD benzeri,8.1,195,True,False,2025-12-05 22:17:16+00:00,True
+Automattic/pocket-casts-ios,TBD benzeri,8.1.1,7,False,False,2025-12-12 19:20:04+00:00,False
